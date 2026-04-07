@@ -30,7 +30,7 @@ These aren't mutually exclusive — chat for day-to-day work, Claude Code for de
 
 ## How the tools layer
 
-Here's how everything relates — a diagram will live here, but the text version:
+Here's how everything relates:
 
 ```
 Foundation
@@ -56,7 +56,7 @@ Your application
 Worth noting:
 
 - **The concepts here aren't Claude-specific.** This guide is Claude-first because it's 8th Light's primary tool, but the same ideas apply across models. Open source models like Llama and Mistral sit at the same layer and are worth knowing about, especially when data residency matters.
-- **MCP is what makes Claude Desktop powerful.** Without it, Claude Desktop is a chat window. With it, Claude can reach into your actual environment.
+- **MCP is what makes Claude Desktop more than a chat interface.** Without it, Claude Desktop is a capable chat client — file uploads, Projects, and all the standard Claude features. With it, Claude can reach into your actual environment: filesystem, GitHub, databases, Slack.
 - **You don't need LangChain to build with AI.** Many useful applications are just direct API calls with good prompts. LangChain and LangGraph are useful when your workflows get complex enough to need orchestration.
 
 ---

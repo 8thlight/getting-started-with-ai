@@ -86,7 +86,7 @@ A practical rule: if you'd want a teammate to have the same context, put it in t
 
 Run `/init` inside a Claude Code session to auto-generate a project-level CLAUDE.md based on your codebase. Or ask Claude to help you write one — describe your project and preferences and let it draft it. Either way, review it afterward.
 
-Keep it focused and under 200 lines. If it gets long, Claude's adherence starts to degrade. Break detailed rules into separate files in `.claude/rules/` and reference them from the main file.
+Keep it focused — under 200 lines is a reasonable target. In practice, longer files tend to dilute adherence, though the exact threshold varies. Break detailed rules into separate files in `.claude/rules/` and reference them from the main file.
 
 ---
 
@@ -120,6 +120,8 @@ A practical first hook to install: [claude-code-safety-net](https://github.com/k
 /plugin marketplace add kenryu42/cc-marketplace
 /plugin install safety-net@cc-marketplace
 ```
+
+*The plugin installation syntax may change as the tooling evolves. Check the [claude-code-safety-net repo](https://github.com/kenryu42/claude-code-safety-net) for current install instructions.*
 
 See the [Hooks entry in the glossary](../GLOSSARY.md#hooks-claude-code) for more on what hooks can do.
 

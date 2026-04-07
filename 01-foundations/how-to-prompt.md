@@ -1,6 +1,6 @@
 # How to Prompt
 
-Prompting isn't a special skill — it's just communication. The same things that make a request clear to a colleague make it clear to Claude: context, specificity, and a sense of what "good" looks like.
+Prompting is a learnable skill — and the same things that make a request clear to a colleague make it clear to Claude: context, specificity, and a sense of what "good" looks like.
 
 ---
 
@@ -16,7 +16,7 @@ This doesn't mean writing paragraphs of preamble. It means including the things 
 
 Vague requests get vague responses. "Make this better" could mean a dozen things. "Refactor this function to be more readable — prefer smaller helper functions and clear variable names, don't change behavior" is much harder to misread.
 
-If you have a preference about format, length, or style, say so. Claude will follow reasonable instructions. If you find yourself repeating the same instructions across conversations, that's a sign it belongs in your `CLAUDE.md` file — see [CLAUDE.md in the glossary](../GLOSSARY.md#claudemd) for more.
+If you have a preference about format, length, or style, say so. Claude will generally follow reasonable instructions. If you find yourself repeating the same instructions across conversations, that's a sign it belongs in your `CLAUDE.md` file — see [CLAUDE.md in the glossary](../GLOSSARY.md#claudemd) for more.
 
 > **Level up:** The practice of deliberately shaping everything an agent sees — not just individual prompts — is called context engineering. See [context-engineering.md](../approaches/context-engineering.md).
 
