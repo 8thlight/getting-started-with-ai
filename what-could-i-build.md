@@ -1,0 +1,131 @@
+# What Could I Build?
+
+A map of common AI application patterns — what they are, what they involve technically, and where to start. Pick the one that matches what you're trying to do.
+
+---
+
+## Chatbot / Q&A over your own content
+
+**What it is:** A conversational interface that answers questions using a specific body of content — product docs, internal knowledge bases, support articles, codebases, legal documents.
+
+**The core pattern:** RAG (Retrieval-Augmented Generation). You embed your documents, store them in a vector database, retrieve relevant chunks at query time, and include them in the prompt. The model answers based on what it's given rather than what it was trained on.
+
+**Key concepts:** [RAG](../GLOSSARY.md#rag-retrieval-augmented-generation), [embeddings](../GLOSSARY.md#embedding), [vector database](../GLOSSARY.md#vector-database), [grounding](../GLOSSARY.md#grounding)
+
+**What you'll need:**
+- An embedding model (Anthropic, OpenAI, or open source)
+- A vector database (Pinecone, pgvector, Chroma, Weaviate)
+- An ingestion pipeline to embed and store your documents
+- A retrieval step that runs at query time
+- A prompt that includes retrieved content and instructions for how to use it
+
+**Start here:** [chatbots-101.md](./chatbots-101.md), [rag-and-vectors.md](./rag-and-vectors.md)
+
+---
+
+## Code reviewer
+
+**What it is:** An automated reviewer that reads diffs or pull requests and surfaces issues — bugs, style violations, security concerns, missing tests, architectural drift.
+
+**The core pattern:** Tool use + structured output. The model reads the diff, applies a set of review criteria, and returns structured feedback. Can run as a GitHub Action, a CI step, or a Claude Code hook.
+
+**Key concepts:** [tool use](../GLOSSARY.md#tool-use), [prompt engineering](../GLOSSARY.md#prompt-engineering), [MCP](../GLOSSARY.md#mcp-model-context-protocol)
+
+**What you'll need:**
+- Access to the diff or PR (GitHub API, `git diff`, or MCP)
+- A well-designed review prompt with explicit criteria
+- A structured output format so results are parseable
+- A delivery mechanism (comment on PR, Slack message, CI annotation)
+
+**Worth knowing:** The quality of the review is almost entirely determined by the quality of the prompt. Vague criteria produce vague feedback. Specific criteria ("flag any database query inside a loop," "require error handling on all async functions") produce actionable feedback.
+
+**Start here:** [mcp-and-tools.md](./mcp-and-tools.md), the code review prompt in [prompts/README.md](../01-foundations/prompts/README.md)
+
+---
+
+## Document summarization or extraction
+
+**What it is:** A pipeline that reads documents — PDFs, contracts, reports, emails — and extracts or summarizes specific information.
+
+**The core pattern:** Direct API call with structured output. For short documents, pass the full text. For long ones, chunk and summarize in passes, or use RAG if you need to query across many documents.
+
+**Key concepts:** [context window](../GLOSSARY.md#context-window), [grounding](../GLOSSARY.md#grounding), [RAG](../GLOSSARY.md#rag-retrieval-augmented-generation)
+
+**What you'll need:**
+- A document ingestion step (PDF parsing, OCR if needed)
+- A prompt that specifies exactly what to extract and in what format
+- Output validation — models can miss fields or hallucinate values
+- Consideration for what happens when the document doesn't contain what you're looking for
+
+**Worth knowing:** Extraction tasks (pull out specific fields) are more reliable than summarization tasks (synthesize meaning). The more structured the output format, the easier it is to validate.
+
+**Start here:** [rag-and-vectors.md](./rag-and-vectors.md) for multi-document cases
+
+---
+
+## Ticket triage / classification
+
+**What it is:** A pipeline that reads incoming items — support tickets, bug reports, feature requests, alerts — and classifies, routes, or prioritizes them.
+
+**The core pattern:** Classification with structured output. The model reads the item, applies a taxonomy, and returns a category, priority, or routing decision. Can run as a webhook, a queue consumer, or a scheduled job.
+
+**Key concepts:** [prompt engineering](../GLOSSARY.md#prompt-engineering), [tool use](../GLOSSARY.md#tool-use), [hallucination](../GLOSSARY.md#hallucination)
+
+**What you'll need:**
+- A clear taxonomy with definitions for each category
+- Example items for each category (few-shot examples in the prompt)
+- Structured output so the classification is parseable
+- A fallback for low-confidence classifications — don't route everything automatically
+
+**Worth knowing:** Classification is one of the more reliable things you can do with an LLM. They degrade gracefully with a well-designed fallback ("unsure" as a valid output class).
+
+**Start here:** [chatbots-101.md](./chatbots-101.md) for the API basics
+
+---
+
+## Recommendation engine
+
+**What it is:** A system that suggests relevant items — content, products, people, resources — based on user behavior, preferences, or context.
+
+**The core pattern:** Embeddings for semantic similarity, optionally combined with an LLM for explanation or personalization. You embed your items and user context, retrieve the most similar items, and optionally use a model to rank or explain the results.
+
+**Key concepts:** [embedding](../GLOSSARY.md#embedding), [vector database](../GLOSSARY.md#vector-database), [RAG](../GLOSSARY.md#rag-retrieval-augmented-generation)
+
+**What you'll need:**
+- Embeddings for your item catalog
+- User context to embed at query time (history, preferences, current session)
+- A vector search to retrieve candidates
+- Optionally, a ranking or explanation step using a model
+
+**Worth knowing:** Pure embedding similarity is fast and cheap. LLM ranking or explanation adds latency and cost. Start with similarity alone and add the model layer only where it adds measurable value.
+
+**Start here:** [rag-and-vectors.md](./rag-and-vectors.md)
+
+---
+
+## Autonomous agent / workflow automation
+
+**What it is:** A system where an AI agent takes a sequence of actions to accomplish a goal — researching, writing, executing code, calling APIs, opening PRs, sending messages — without a human in the loop for every step.
+
+**The core pattern:** Agent loop with tools. The model decides what to do next, calls a tool, observes the result, and continues until the task is done or it needs human input.
+
+**Key concepts:** [agent](../GLOSSARY.md#agent--agentic-workflow), [tool use](../GLOSSARY.md#tool-use), [MCP](../GLOSSARY.md#mcp-model-context-protocol), [LangGraph](../GLOSSARY.md#langgraph)
+
+**What you'll need:**
+- A clear task definition with explicit scope and success criteria
+- Tools the agent can call (APIs, file system, databases, external services)
+- Human checkpoints for decisions with significant consequences
+- Logging and observability — agentic systems fail in non-obvious ways
+- A way to stop and recover if something goes wrong
+
+**Worth knowing:** Agentic systems are capable and hard to debug. Build incrementally — start with a single-step tool call, get that right, then chain steps. Read [safety.md](./safety.md) before you deploy anything with real-world side effects.
+
+**Start here:** [agentic-systems.md](./agentic-systems.md), [mcp-and-tools.md](./mcp-and-tools.md)
+
+---
+
+## Something else
+
+These patterns cover a lot of ground but not everything. If what you're building doesn't fit neatly into one of the above, the underlying question is the same: what does the model need to see to do this well, and what do you need to do with its output?
+
+Start with the [Glossary](../GLOSSARY.md) to make sure you have the vocabulary, then bring your specific problem to #ai-explorers.
