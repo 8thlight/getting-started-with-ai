@@ -1,6 +1,6 @@
 # Resources
 
-Curated links to external resources. Everything here has been selected because it's actually useful — not because it's comprehensive.
+Curated links to external resources.
 
 - **[Courses](./courses.md)** — structured learning, from introductory to advanced
 - **[Docs and references](./docs-and-references.md)** — official documentation, APIs, and quick references
