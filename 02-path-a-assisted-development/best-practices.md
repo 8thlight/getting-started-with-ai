@@ -53,7 +53,7 @@ Some people find that giving Claude Code one test at a time, rather than a full 
 
 If you notice Claude Code modifying tests rather than implementing against them, being explicit helps: "Make this test pass. Do not modify the test."
 
-> **Level up:** Try a two-agent workflow — one agent writes the tests, a separate agent implements against them without seeing the test code first. See [multi-agent TDD](./advanced/multi-agent-tdd.md).
+> **Level up:** Try a two-agent workflow — one agent writes the tests, a separate agent implements against them without seeing the test code first. See [multi-agent TDD](../advanced/multi-agent-tdd.md).
 
 ---
 

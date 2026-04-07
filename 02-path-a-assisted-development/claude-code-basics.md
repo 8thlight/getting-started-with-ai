@@ -119,4 +119,4 @@ Then run `/init` to generate a `CLAUDE.md` based on what it learned. Review that
 
 ## What's next
 
-Once you're comfortable with a basic session, the next step is understanding how Claude Code fits into a test-driven workflow. Head to [tdd-with-agents.md](./tdd-with-agents.md).
+Once you're comfortable with a basic session, the next step is understanding how Claude Code fits into a test-driven workflow. Head to [best-practices.md](./best-practices.md#tdd).
