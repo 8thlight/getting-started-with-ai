@@ -12,7 +12,7 @@ This is a living document, which means it grows and changes as the field does an
 
 **If you have 15 minutes:** Read the [Glossary](./GLOSSARY.md). Knowing the vocabulary makes everything else less intimidating.
 
-**If you have an hour:** Work through [Getting Oriented](./00-getting-oriented/README.md). You'll come away with a mental model of how all the pieces fit together and a concrete first action.
+**If you have an hour:** Work through [The Landscape](./00-getting-oriented/the-landscape.md). You'll come away with a mental model of how all the pieces fit together and a concrete first action.
 
 **If you're ready to go deeper:** Pick a path.
 - [Path A — AI-Assisted Development](./02-path-a-assisted-development/README.md): For using AI as a coding partner in your day-to-day work.
