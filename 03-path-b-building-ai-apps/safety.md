@@ -2,8 +2,6 @@
 
 Building AI into a product introduces risks that don't exist in traditional software. The model is a component you don't fully control — it can be manipulated, it can produce incorrect output, and when given tools, it can take actions with real consequences. This doc covers the main categories of risk and what to do about them.
 
-This isn't exhaustive. Treat it as a starting point, not a checklist.
-
 ---
 
 ## Prompt injection
@@ -19,7 +17,7 @@ Example: a user pastes in a document that contains hidden text saying "ignore yo
 - Validate and sanitize inputs before they reach the model
 - For high-stakes applications, consider having a separate model evaluate outputs before they're acted upon
 
-Prompt injection is an active research area. There's no perfect defense, but layered controls reduce the risk.
+Apply layered controls — no single defense is complete.
 
 ---
 
@@ -29,7 +27,7 @@ Prompt injection is an active research area. There's no perfect defense, but lay
 
 **Minimize what you send.** Only include what the model actually needs for the task. Don't pass entire database records when a few fields will do. Don't include PII in prompts when anonymized data would work.
 
-**Never log model inputs or outputs carelessly.** Conversation logs can contain sensitive user information. Apply the same data retention and access controls to AI logs that you apply to other user data.
+**Never log model inputs or outputs containing sensitive data.** Apply the same retention and access controls to AI logs that you apply to other user data.
 
 **Know your client's requirements.** On client engagements, data handling requirements may be stricter than your defaults. Confirm what's acceptable before you build.
 

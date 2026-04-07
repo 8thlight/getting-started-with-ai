@@ -18,9 +18,7 @@ This is a living document, which means it grows and changes as the field does an
 - [Path A — AI-Assisted Development](./02-path-a-assisted-development/README.md): For using AI as a coding partner in your day-to-day work.
 - [Path B — Building AI Applications](./03-path-b-building-ai-apps/README.md): For building AI into the products and systems you deliver.
 
-At some point, knowing both will serve you well.
-
-Throughout the guide you'll find **Level up** callouts pointing to more advanced topics when you're ready for them.
+Throughout the guide, **Level up** sections point to advanced topics.
 
 ---
 

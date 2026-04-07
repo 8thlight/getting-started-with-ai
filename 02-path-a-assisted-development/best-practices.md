@@ -12,19 +12,19 @@ Patterns and observations from people using Claude Code.
 
 **Trusting output in unfamiliar areas.** Claude Code is confident even when it's wrong. In parts of a codebase you know well, you'll catch mistakes. In parts you don't, you might not notice until later.
 
-**Using it to avoid understanding something.** For routine tasks, delegating without fully understanding the output is a tradeoff some people make. For anything security-sensitive, architecturally important, or broken in a non-obvious way — understand it first. Delegating understanding is how you accumulate code you can't maintain.
+**Don't use it to avoid understanding.** Delegating without understanding is a tradeoff for routine tasks. For anything security-sensitive, architecturally important, or broken in a non-obvious way — understand it first. That's how you avoid accumulating code you can't maintain.
 
 ---
 
 ## Things worth trying
 
-**Leading with the outcome, not the steps.** Describing the end state can work better than describing the procedure. "Add input validation to the registration endpoint so that empty strings and nulls are rejected with a 422" gives Claude Code more room to find a good approach than walking it through each step — though for complex multi-part tasks, more explicit direction sometimes helps.
+**Leading with the outcome, not the steps.** "Add input validation to the registration endpoint so that empty strings and nulls are rejected with a 422" gives Claude Code more room to find a good approach than walking it through each step. For complex multi-part tasks, more explicit direction helps.
 
 **A passing test as a definition of done.** A failing test that Claude Code needs to pass removes a lot of ambiguity about what "done" means. Review the tests — passing tests don't always test what matters.
 
 **One thing at a time.** Chaining multiple unrelated tasks tends to produce large diffs that are hard to review. Finishing one thing, reviewing it, then moving on tends to produce better output and keeps you more in control.
 
-**Orientation before implementation on an unfamiliar codebase.** Asking Claude Code to read the codebase and explain how it's structured before touching anything surfaces assumptions early and tends to produce better implementation work afterward.
+**Orientation before implementation on an unfamiliar codebase.** Ask Claude Code to read and explain the structure before touching anything. It surfaces assumptions early and produces better implementation work afterward.
 
 ---
 

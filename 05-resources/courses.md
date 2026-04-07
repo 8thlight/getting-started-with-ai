@@ -5,10 +5,10 @@
 8th Light has a Claude subscription — Anthropic Academy courses are included. Find all of the following at [anthropic.skilljar.com](https://anthropic.skilljar.com).
 
 **Recommended starting points:**
-- **Claude 101** — using Claude for everyday work tasks. Good first stop if you're new to Claude.
-- **Claude Code in Action** — integrating Claude Code into your development workflow. Start here for Path A.
+- **Claude 101** — using Claude for everyday work tasks.
+- **Claude Code in Action** — integrating Claude Code into your development workflow. Path A foundation.
 - **AI Fluency** — working with AI systems effectively, efficiently, ethically, and safely.
-- **Building with the Claude API** — the full spectrum of working with Anthropic models via the API. Start here for Path B.
+- **Building with the Claude API** — working with Anthropic models via the API. Path B foundation.
 
 ---
 

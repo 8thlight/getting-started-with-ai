@@ -1,6 +1,6 @@
 # Glossary
 
-A quick reference for terms you'll run into. Definitions are intentionally plain — if you want to go deeper on any of these, the relevant sections of this guide will point you there.
+A quick reference for terms you'll run into.
 
 ---
 
@@ -29,7 +29,7 @@ The unit a model uses to process text — roughly four characters, or about thre
 ### Hallucination
 When a model generates something that sounds confident and plausible but is factually wrong. This happens because models are pattern-matchers — they generate what seems likely to come next, not what is provably true. Hallucinations are more common with specific facts (dates, names, numbers, API signatures) than with general reasoning.
 
-*What to do about it: Don't treat model output as ground truth for things that are verifiable. Check facts, test generated code, and read what the model gives you rather than copy-pasting blindly.*
+*Verify facts, test generated code, and audit output before use.*
 
 ### Grounding
 Giving a model accurate, specific information to work from — rather than relying on what it learned during training. Grounding reduces hallucination and makes responses more relevant to your actual situation. Sharing relevant context — a file, a spec, a chunk of documentation — before asking a question is a form of grounding.
@@ -39,7 +39,7 @@ Giving a model accurate, specific information to work from — rather than relyi
 ### Fine-tuning
 Training a model further on a specific dataset to specialize its behavior. The base model learns general language patterns; fine-tuning teaches it to behave differently for a specific use case — like always responding in a certain format, or understanding domain-specific terminology. Most developers won't need to fine-tune a model.
 
-*When it comes up: Fine-tuning is sometimes proposed as a solution to hallucination or inconsistency. For many use cases, good prompting and grounding gets you further with less effort — but there are legitimate cases for it, particularly when consistent output format or domain-specific vocabulary matters.*
+*Fine-tuning addresses hallucination or inconsistency in some cases, but good prompting and grounding usually gets you further. Consider it when consistent output format or domain-specific vocabulary matters.*
 
 ---
 
@@ -130,7 +130,7 @@ The practice of deliberately shaping what an agent sees — the standing instruc
 ### Open Source Models
 AI models whose weights are publicly released — meaning anyone can download and run them. Examples include Meta's Llama series and Mistral. The main appeal is control: you can run them on your own infrastructure, so data never has to leave your environment. They typically require more setup and currently trail frontier models like Claude on capability.
 
-*Data privacy note: Before submitting any code, data, or content to any AI model — open source or otherwise — understand that model's data handling policies. When working with proprietary or sensitive information, check what's acceptable before you paste anything in. When in doubt, ask.*
+*Before submitting proprietary or sensitive data, understand the model's data handling policies.*
 
 *"Open source" in the AI world varies — some models are free to use but have restrictions on commercial use. Check the license. Safety properties also vary widely.*
 

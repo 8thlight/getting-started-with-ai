@@ -13,7 +13,7 @@ This repo follows a standard PR workflow.
 3. Open a PR with a short description of what you changed and why
 4. Someone with merge access will review
 
-For small fixes (typos, broken links, outdated information), just open the PR directly. For larger additions or structural changes, it's worth opening an issue or raising it in #ai-explorers first so you're not writing something that conflicts with work already in progress.
+For small fixes, open a PR directly. For larger changes, open an issue or discuss in #ai-explorers first to avoid conflicts.
 
 ---
 

@@ -63,7 +63,7 @@ Keep it concise. Use bullet points for the details section.
 
 Invoke it with `/pr-description` in any session.
 
-You can write skills with Claude too — describe what you want the skill to do and ask it to draft the Markdown. Superpowers includes a `writing-skills` skill specifically for this if you want a more structured approach.
+You can write skills with Claude too — describe what you need and ask it to draft the Markdown, or use Superpowers' `writing-skills` skill for structure.
 
 The pattern works for anything you find yourself asking Claude Code to do repeatedly — code review checklists, documentation templates, deployment runbooks, onboarding tasks for new repos.
 
@@ -71,7 +71,7 @@ The pattern works for anything you find yourself asking Claude Code to do repeat
 
 ## Workflow systems vs. individual skills
 
-Some skill collections (Superpowers, dev-skills) are workflow systems — they enforce a sequence and expect you to work through it. Individual skills are more like tools you reach for when needed. Workflow systems give you more consistency. Individual skills give you more flexibility. It depends on how you work.
+Some skill collections (Superpowers, dev-skills) are workflow systems — they enforce a sequence and expect you to work through it. Individual skills are more like tools you reach for when needed. Workflow systems give you consistency. Individual skills give you flexibility.
 
 ---
 

@@ -34,9 +34,7 @@ Most of the work is in what you put in the system prompt, what you add to the co
 
 ## When a chatbot is the right answer
 
-Chatbots work well when the interaction is genuinely conversational — the user might ask follow-ups, refine their request, or explore. They work especially well when you have a well-defined body of knowledge to ground responses in.
-
-They're often the wrong answer when the user just needs to find something (search works better), when the task has fixed inputs and outputs (a form or API is more reliable), or when you need guaranteed accuracy — chatbots can and do get things wrong.
+Chatbots suit conversational interactions with a grounded knowledge base. Avoid them when search, a form, or guaranteed accuracy is what the user actually needs.
 
 ---
 

@@ -15,7 +15,7 @@ This path is about using AI while you code. [Path B](../03-path-b-building-ai-ap
 
 ## What to expect
 
-The skills that make you effective here are the same ones that make you effective working with other people: be clear about what you want, catch mistakes early, and know when to take the wheel yourself.
+Clarity, early error detection, and knowing when to intervene matter here as elsewhere.
 
 Agentic workflows surface the quality of your existing infrastructure. Good tests and clear conventions make Claude Code more useful. A messy codebase doesn't break it, but it can make the output less reliable.
 

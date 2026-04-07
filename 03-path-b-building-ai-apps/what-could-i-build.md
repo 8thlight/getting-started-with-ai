@@ -37,7 +37,7 @@ A map of common AI application patterns — what they are, what they involve tec
 - A structured output format so results are parseable
 - A delivery mechanism (comment on PR, Slack message, CI annotation)
 
-**The quality of the review is almost entirely determined by the quality of the prompt.** Vague criteria produce vague feedback. Specific criteria ("flag any database query inside a loop," "require error handling on all async functions") produce actionable feedback.
+**Review quality depends on prompt specificity.** Vague criteria produce vague feedback. Specific criteria ("flag any database query inside a loop," "require error handling on all async functions") produce actionable feedback.
 
 **Start here:** [mcp-and-tools.md](./mcp-and-tools.md), the code review prompt in [prompts/README.md](../01-foundations/prompts/README.md)
 
@@ -57,7 +57,7 @@ A map of common AI application patterns — what they are, what they involve tec
 - Output validation — models can miss fields or hallucinate values
 - Consideration for what happens when the document doesn't contain what you're looking for
 
-**Extraction tasks (pull out specific fields) are more reliable than summarization tasks (synthesize meaning).** The more structured the output format, the easier it is to validate.
+**Extraction tasks are more reliable than summarization.** The more structured the output format, the easier it is to validate.
 
 **Start here:** [rag-and-vectors.md](./rag-and-vectors.md) for multi-document cases
 
@@ -77,7 +77,7 @@ A map of common AI application patterns — what they are, what they involve tec
 - Structured output so the classification is parseable
 - A fallback for low-confidence classifications — don't route everything automatically
 
-**Classification is one of the more reliable things you can do with an LLM.** They degrade gracefully with a well-designed fallback ("unsure" as a valid output class).
+**Classification is reliable with a well-designed fallback.** Include "unsure" as a valid output class.
 
 **Start here:** [chatbots-101.md](./chatbots-101.md) for the API basics
 
@@ -97,7 +97,7 @@ A map of common AI application patterns — what they are, what they involve tec
 - A vector search to retrieve candidates
 - Optionally, a ranking or explanation step using a model
 
-**Pure embedding similarity is fast and cheap.** LLM ranking or explanation adds latency and cost. Start with similarity alone and add the model layer only where it adds measurable value.
+**Start with pure embedding similarity.** Add LLM ranking or explanation only if testing shows it improves results — it adds latency and cost.
 
 **Start here:** [rag-and-vectors.md](./rag-and-vectors.md)
 

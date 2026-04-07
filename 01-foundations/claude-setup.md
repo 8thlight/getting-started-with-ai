@@ -56,10 +56,7 @@ claude
 
 Claude Code reads your project structure on startup. Try asking it to explain the codebase, write a test, or walk through an unfamiliar file.
 
-A few things to know going in:
-- Claude Code can read files, run commands, and write to your project. Review what it's doing, especially early on.
-- Don't point it at client or proprietary code without checking your organization's policy first.
-- Run `claude doctor` if anything seems broken — it diagnoses common configuration issues.
+Review what Claude Code does before approving commands or file changes. Run `claude doctor` for configuration issues.
 
 ---
 
@@ -86,7 +83,7 @@ A practical rule: if you'd want a teammate to have the same context, put it in t
 
 Run `/init` inside a Claude Code session to auto-generate a project-level CLAUDE.md based on your codebase. Or ask Claude to help you write one — describe your project and preferences and let it draft it. Either way, review it afterward.
 
-Keep it focused — under 200 lines is a reasonable target. In practice, longer files tend to dilute adherence, though the exact threshold varies. Break detailed rules into separate files in `.claude/rules/` and reference them from the main file.
+Keep it under 200 lines. Longer files dilute adherence. Break detailed rules into separate files in `.claude/rules/` and reference them from the main file.
 
 ---
 

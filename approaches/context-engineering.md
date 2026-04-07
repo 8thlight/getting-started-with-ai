@@ -21,7 +21,7 @@ All of these compete for space in the context window. The goal isn't to maximize
 
 ## The core tension
 
-Larger context windows have made it tempting to just dump everything in. But more context doesn't always mean better results. An agent's effectiveness can decrease when the context gets too large — relevant instructions get diluted, the model's attention spreads thin, and it becomes harder for the agent to prioritize.
+Larger context windows have made it tempting to just dump everything in. But more context doesn't always mean better results. Excessive context dilutes relevance — instructions get harder to follow and signal gets lost in noise.
 
 The goal is balance: enough context for the agent to do the task well, not so much that the signal gets lost in noise.
 

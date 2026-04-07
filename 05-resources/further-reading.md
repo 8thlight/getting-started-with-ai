@@ -7,10 +7,10 @@ Articles, repos, and other resources worth knowing about. Organized by topic.
 ## AI-assisted development
 
 **[Harness Engineering for Coding Agent Users](https://martinfowler.com/articles/harness-engineering.html)** — Birgitta Böckeler, Thoughtworks (2026)
-The definitive piece on building feedback infrastructure for coding agents. Covers guides vs. sensors, computational vs. inferential controls, harness templates, and the role of the human in steering the system.
+Covers guides vs. sensors, computational vs. inferential controls, harness templates, and the role of the human in steering the system.
 
 **[OpenAI Harness Engineering](https://openai.com/index/harness-engineering/)**
-How OpenAI's team built their harness: layered architecture enforced by custom linters and structural tests, recurring sweeps that scan for drift, and their conclusion that the hardest challenges are now about designing environments and feedback loops.
+OpenAI's implementation: layered architecture enforced by custom linters and structural tests, recurring sweeps that scan for drift, and their conclusion that the hardest challenges are now about designing environments and feedback loops.
 
 **[Context Engineering for Coding Agents](https://martinfowler.com/articles/exploring-gen-ai/context-engineering-coding-agents.html)** — Birgitta Böckeler, Thoughtworks (2026)
 A primer on the features Claude Code and other tools provide for shaping agent context — CLAUDE.md, rules, skills, subagents, hooks — and how to think about them strategically.
@@ -46,7 +46,7 @@ Stripe's write-up on their one-shot end-to-end coding agents, including how they
 A full agentic development workflow built on composable skills — spec, planning, TDD, subagent-driven implementation, code review, git worktrees. Installable directly into Claude Code.
 
 **[Beads](https://github.com/steveyegge/beads)** — Steve Yegge
-Persistent, structured memory for coding agents. Replaces markdown task lists with a dependency-aware, git-backed issue tracker that travels with your code. Solves the "50 First Dates" problem — agents waking up with no memory of previous sessions. Pairs well with Claude Code for long-horizon tasks and multi-agent workflows.
+A dependency-aware, git-backed task tracker for agents. Provides continuity across sessions. Pairs well with Claude Code for long-horizon tasks and multi-agent workflows.
 
 **[dev-skills](https://github.com/teambrilliant/dev-skills)**
 Core dev lifecycle skills for Claude Code: decompose → shape → plan → implement → QA.

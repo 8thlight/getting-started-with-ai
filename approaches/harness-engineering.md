@@ -51,3 +51,9 @@ For a practical implementation you can install directly into Claude Code, see th
 ---
 
 > **Level up:** Once your harness is in place, hooks let you automate it — running your linter or type checker after every file edit without having to ask. See the [Hooks entry in the glossary](../GLOSSARY.md#hooks-claude-code) and the [claude-code-safety-net](https://github.com/kenryu42/claude-code-safety-net) repo for a working example.
+
+---
+
+## What's next
+
+Head to [skills-and-workflows.md](../02-path-a-assisted-development/skills-and-workflows.md) to see how installable skills can bring a lot of this infrastructure together out of the box.

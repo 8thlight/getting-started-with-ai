@@ -6,7 +6,7 @@ This is a level up from [TDD with Claude Code](../02-path-a-assisted-development
 
 ## The pattern
 
-In standard TDD with Claude Code, one agent writes both the tests and the implementation. One risk is that the agent writes tests that pass its own implementation rather than tests that define the behavior you actually want.
+In standard TDD with Claude Code, one agent writes both the tests and the implementation. One risk is that the agent writes tests that pass its own implementation rather than tests that specify the behavior.
 
 The two-agent approach separates those concerns:
 
@@ -22,7 +22,7 @@ The separation reduces the chance of Agent B writing tests that favor its own im
 
 The test becomes a real specification rather than a verification of what was already built. If Agent B's implementation can't pass Agent A's tests, the mismatch surfaces earlier — sometimes revealing ambiguities in the requirements that a single-agent workflow would have papered over.
 
-It mirrors how TDD works when done well with human developers: the person who writes the tests is thinking about behavior and interface, not implementation. Keeping those roles separate preserves that discipline.
+It mirrors human TDD: test writer focuses on behavior and interface, not implementation.
 
 ---
 
@@ -66,10 +66,10 @@ Confirm the tests pass before moving on — you're the connection between the tw
 
 ## When it's worth the overhead
 
-Two sessions take more time and coordination than one. It's most worth it when:
+Use this pattern when:
 
 - The behavior is complex enough that a single agent may take shortcuts
 - You're working on something where test quality matters a lot — security-sensitive code, core business logic, public APIs
 - You want to use the tests as documentation and need them to be genuinely independent of the implementation
 
-For routine tasks, single-agent TDD is usually enough.
+Use single-agent TDD for routine tasks.
