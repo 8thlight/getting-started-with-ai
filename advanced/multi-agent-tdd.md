@@ -50,7 +50,7 @@ the tests require.
 [paste the tests]
 ```
 
-Verify the tests pass — don't take Session 2's word for it. A session can report success while having quietly modified a test or written one that passes trivially. Check the actual test output.
+Confirm the tests pass before moving on — you're the connection between the two sessions.
 
 ---
 
