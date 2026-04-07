@@ -1,8 +1,8 @@
 # Getting Started with AI at 8th Light
 
-AI is moving fast. If you're not sure where to start, or which parts are actually worth your time — this is the place to start.
+A practical guide to working with AI at 8th Light — as a tool in your development workflow, and as a component in the software you build.
 
-This walks you through the foundational concepts, gets you set up with the right tools, and then helps you find the path that matches what you're trying to do.
+Start wherever makes sense for where you are.
 
 ---
 
