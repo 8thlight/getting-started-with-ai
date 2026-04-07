@@ -32,7 +32,7 @@ Paste in a function without great test coverage and ask:
 
 Claude Code works directly in your terminal against your actual project — no copying code in and out of a chat window. Setup is in [claude-code-basics.md](../02-path-a-assisted-development/claude-code-basics.md).
 
-Anthropic Academy has several relevant courses if you want structured learning: Claude 101, Claude Code in Action, AI Fluency, Building with the Claude API.
+For structured learning, see the [courses page](../05-resources/courses.md) — Anthropic Academy has several relevant ones covered there.
 
 ---
 
