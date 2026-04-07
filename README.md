@@ -1,8 +1,8 @@
 # Getting Started with AI at 8th Light
 
-AI is moving fast. If you've felt behind, or unsure where to start — that's not a personal failing. That's a completely reasonable way to feel. The goal here is to give you a real starting point.
+AI is moving fast. If you're not sure where to start, or which parts are actually worth your time — this is the place to start.
 
-This walks you through the foundational concepts, gets you set up with the right tools, and then helps you find the path that actually matches what you're trying to do. By the end of it, you'll know what to learn next and why.
+This walks you through the foundational concepts, gets you set up with the right tools, and then helps you find the path that matches what you're trying to do.
 
 ---
 
