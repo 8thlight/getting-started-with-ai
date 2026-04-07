@@ -46,7 +46,7 @@ Training a model further on a specific dataset to specialize its behavior. The b
 ## Tools and Interfaces
 
 ### Claude
-Anthropic's AI assistant — the primary AI tool at 8th Light. Available as a chat interface at claude.ai, via API for building applications, and via Claude Code for development workflows. Claude is known for its large context window, strong reasoning, and safety focus. The primary AI tool at 8th Light.
+Anthropic's AI assistant and the primary AI tool at 8th Light. Available as a chat interface at claude.ai, via API for building applications, and via Claude Code for development workflows. Known for its large context window, strong reasoning, and safety focus.
 
 *Get access: Email software@8thlight.com.*
 
