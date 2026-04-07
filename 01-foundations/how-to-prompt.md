@@ -22,7 +22,7 @@ If you have a preference about format, length, or style, say so. Claude will gen
 
 **Iterate, don't restart**
 
-If the first response isn't right, push back in the same conversation rather than starting over. Claude carries everything from earlier in the current conversation — use that rather than starting over with a fresh prompt.
+If the first response isn't right, push back in the same conversation rather than starting over. Claude carries the full conversation history — use that context to correct and refine rather than re-prompting from scratch.
 
 **Tell it when something is wrong**
 

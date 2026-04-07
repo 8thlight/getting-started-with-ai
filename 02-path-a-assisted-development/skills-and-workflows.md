@@ -28,7 +28,7 @@ A few places to look:
 
 ## Skills worth knowing about
 
-The ecosystem is growing. Here's what's solid as of now — check each repo for current install instructions.
+Here are some solid options — check each repo for current install instructions.
 
 **[Superpowers](https://github.com/obra/superpowers)** — a full development workflow built on composable skills. Covers spec, planning, TDD, subagent-driven implementation, code review, and git worktree management. Skills trigger automatically when relevant.
 

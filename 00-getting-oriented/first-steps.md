@@ -8,13 +8,13 @@ Here's where to start.
 
 If you don't have a Claude account yet, email software@8thlight.com to get set up. Claude is 8th Light's primary AI tool and your starting point for everything in this guide.
 
-Once you're in, spend a few minutes just poking around. You don't need a plan yet.
+Once you're in, explore the interface before diving into the prompts below.
 
 ---
 
 ## Step 2: Try these three prompts
 
-These aren't exercises — they're things that will help you right now. For all three, you'll be using Claude in the browser at [claude.ai](https://claude.ai). Nothing to install yet.
+These aren't exercises — they're things that will help you right now. For all three, you'll be using Claude in the browser at [claude.ai](https://claude.ai).
 
 If you'd rather start with the desktop app, download it at [claude.com/download](https://claude.com/download) — it has the same chat capabilities as the browser, plus MCP support for connecting Claude to local tools and your filesystem. Either works for these first steps.
 
@@ -48,9 +48,12 @@ If you're stuck on something, describe it to Claude the same way you'd describe 
 
 Claude Code is where things open up. Instead of copying code in and out of a chat window, Claude Code works directly in your terminal against your actual project.
 
-You don't have to do this on day one — but it's the natural next move once you've gotten comfortable with the chat interface.
+Setup instructions and a walkthrough are in [claude-code-basics.md](../02-path-a-assisted-development/claude-code-basics.md). When you're ready to go deeper, Anthropic Academy has several relevant courses:
 
-Setup instructions and a walkthrough are in [claude-code-basics.md](../02-path-a-assisted-development/claude-code-basics.md). When you're ready to go deeper, the [Claude Code in Action](https://anthropic.skilljar.com) course on Anthropic Academy is a solid end-to-end introduction.
+- Claude 101
+- Claude Code in Action
+- AI Fluency
+- Building with the Claude API
 
 ---
 

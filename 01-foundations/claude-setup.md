@@ -129,4 +129,4 @@ See the [Hooks entry in the glossary](../GLOSSARY.md#hooks-claude-code) for more
 
 ## What's next
 
-If you haven't read [how-to-prompt.md](./how-to-prompt.md) yet, that's a good next stop. Otherwise head into [Path A](../02-path-a-assisted-development/README.md) to start using Claude Code on a real project.
+Next: [how-to-prompt.md](./how-to-prompt.md) for prompting patterns, or [Path A](../02-path-a-assisted-development/README.md) to start using Claude Code on a real project.

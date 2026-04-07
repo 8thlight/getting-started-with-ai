@@ -15,7 +15,7 @@ A few ground rules before using any of these:
 
 ## Output styles in Claude Code
 
-Before diving into individual prompts, it's worth knowing that Claude Code has built-in output styles that change how it responds across your entire session. Run `/config` and select **Output style** to switch.
+Claude Code has built-in output styles that change how it responds across your entire session. Run `/config` and select **Output style** to switch.
 
 Three built-in options:
 
@@ -23,7 +23,7 @@ Three built-in options:
 - **Explanatory** — adds "Insights" between responses explaining implementation choices and codebase patterns. Good when you want to understand *why*, not just get the code.
 - **Learning** — collaborative mode where Claude adds `TODO(human)` markers in the code for you to implement yourself, and asks you to contribute pieces rather than writing everything for you. Worth trying if you're actively trying to build skills, not just get things done.
 
-You can also create custom output styles as Markdown files in `~/.claude/output-styles` (user-level) or `.claude/output-styles` (project-level). Full docs: [code.claude.com/docs/en/output-styles](https://code.claude.com/docs/en/output-styles).
+You can also create custom output styles as Markdown files in `~/.claude/output-styles` (user-level) or `.claude/output-styles` (project-level). See the Claude Code documentation for full details.
 
 ---
 

@@ -2,7 +2,7 @@
 
 Claude Code runs in your terminal and works directly in your project. It can read your files, run commands, write and edit code, manage git, and iterate — all without copying anything in or out of a chat window.
 
-Because Claude Code runs with your permissions on your machine, it's worth treating it with the same care you'd apply to any process running as you. When it asks permission to run a command or make a file change, read the prompt before approving. Clicking through without looking is the same as running those commands yourself. For higher-stakes projects, the [safety-net hook](https://github.com/kenryu42/claude-code-safety-net) should catch destructive git and filesystem commands before they execute — worth installing early.
+Because Claude Code runs with your permissions on your machine, it's worth treating it with the same care you'd apply to any process running as you. When it asks permission to run a command or make a file change, read the prompt before approving. Clicking through without looking is the same as running those commands yourself. For higher-stakes projects, the [safety-net hook](https://github.com/kenryu42/claude-code-safety-net) — a community-maintained tool, not part of Claude Code itself — intercepts destructive git and filesystem commands before they execute.
 
 ---
 
@@ -55,9 +55,9 @@ Review @src/auth/login.ts and tell me if there are any security concerns
 
 ## Reading its output
 
-Claude Code narrates what it's doing as it works. Get in the habit of reading this rather than skipping to the result. You'll catch wrong assumptions early — before they compound into larger problems.
+Claude Code narrates what it's doing as it works. Read it rather than skipping to the result — wrong assumptions caught early are cheaper to fix than ones that compound.
 
-When it makes file changes, you'll see diffs. Review them the same way you'd review a PR from a colleague. Claude Code can be confidently wrong, especially around edge cases, business logic it doesn't have context for, and anything that requires knowledge outside the codebase.
+When it makes file changes, you'll see diffs. Claude Code can be confidently wrong, especially around edge cases, business logic it doesn't have context for, and anything that requires knowledge outside the codebase.
 
 If something looks off, say so immediately:
 

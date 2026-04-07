@@ -6,7 +6,7 @@ Patterns and observations from people using Claude Code.
 
 ## Things that can go wrong
 
-**Approving prompts without reading them.** Claude Code asks before running commands and making file changes. It's easy to approve everything quickly — but reading prompts is one of the more reliable safety levers you have. Worth slowing down for.
+**Approving prompts without reading them.** Claude Code asks before running commands and making file changes. Reading those prompts is one of the more reliable safety levers you have.
 
 **Long sessions without checkpoints.** The longer Claude Code runs without a review, the harder it can be to understand what changed and why. Shorter, focused sessions with frequent commits tend to make mistakes easier to catch and revert.
 
@@ -20,7 +20,7 @@ Patterns and observations from people using Claude Code.
 
 **Leading with the outcome, not the steps.** Describing the end state can work better than describing the procedure. "Add input validation to the registration endpoint so that empty strings and nulls are rejected with a 422" gives Claude Code more room to find a good approach than walking it through each step — though for complex multi-part tasks, more explicit direction sometimes helps.
 
-**A passing test as a definition of done.** A failing test that Claude Code needs to pass removes a lot of ambiguity about what "done" means. Worth noting that Claude Code can write tests that pass without really testing what matters — review them.
+**A passing test as a definition of done.** A failing test that Claude Code needs to pass removes a lot of ambiguity about what "done" means. Review the tests — passing tests don't always test what matters.
 
 **One thing at a time.** Chaining multiple unrelated tasks tends to produce large diffs that are hard to review. Finishing one thing, reviewing it, then moving on tends to produce better output and keeps you more in control.
 
@@ -41,7 +41,7 @@ Patterns and observations from people using Claude Code.
 - If you need to reference an environment variable, reference it by name only
 ```
 
-**If something goes wrong, Claude Code can help you recover.** Ask it to walk you through the right git commands for your situation — it knows `git stash`, `git reset`, `git reflog` and when to use them. That said, if Claude Code caused the problem, it's worth understanding what happened yourself before asking it to fix it.
+**If something goes wrong, Claude Code can walk you through the right git commands for the situation.** That said, if Claude Code caused the problem, understand what happened before asking it to fix it.
 
 **Hooks add a layer of protection.** The [claude-code-safety-net](https://github.com/kenryu42/claude-code-safety-net) is one example of a hook that should catch destructive git and filesystem commands before they execute. There are other hook-based tools in the community worth exploring too.
 

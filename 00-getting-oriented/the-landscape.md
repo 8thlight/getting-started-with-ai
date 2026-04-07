@@ -8,7 +8,7 @@ A quick orientation to how the pieces fit together.
 
 An LLM (Large Language Model) is a model trained on a large corpus of text to predict what comes next in a sequence. The surprising part is that useful behavior — reasoning, code generation, summarization, conversation — emerges from doing that one task at enormous scale.
 
-As a developer, the mental model that matters is this: **you're working with a stateless function.** You send in a context window — your prompt, conversation history, any files or instructions you've included — and you get back a completion. There's no memory between calls unless you build it. There's no understanding in the human sense, just very good pattern completion over a very large training set.
+As a developer, the mental model that matters is this: **you're working with a stateless function.** You send in a context window — your prompt, conversation history, any files or instructions you've included — and you get back a completion. There's no memory between calls unless you build it.
 
 The practical implication: the richer and more grounded your input, the better your output. Garbage in, garbage out still applies.
 
@@ -53,7 +53,7 @@ Your application
 └── Built on top of any of the above
 ```
 
-Worth noting:
+A few things to keep in mind:
 
 - **The concepts here aren't Claude-specific.** This guide is Claude-first because it's 8th Light's primary tool, but the same ideas apply across models. Open source models like Llama and Mistral sit at the same layer and are worth knowing about, especially when data residency matters.
 - **MCP is what makes Claude Desktop more than a chat interface.** Without it, Claude Desktop is a capable chat client — file uploads, Projects, and all the standard Claude features. With it, Claude can reach into your actual environment: filesystem, GitHub, databases, Slack.

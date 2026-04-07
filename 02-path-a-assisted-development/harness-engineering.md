@@ -36,7 +36,7 @@ This is also what makes the [RPI workflow](../GLOSSARY.md#rpi-research--plan--im
 
 ## Getting there incrementally
 
-You don't need a perfect harness before you start using Claude Code. But it's worth building toward one deliberately, especially on projects where you plan to use agents heavily.
+You don't need a perfect harness before you start using Claude Code, but build toward one on projects where you plan to use agents heavily.
 
 A practical approach: treat every task that touches untested code as an opportunity to add tests. When Claude Code modifies a function, have it write tests for that function as part of the same task. Over time the coverage improves without requiring a dedicated test-writing sprint.
 
@@ -44,7 +44,7 @@ A practical approach: treat every task that touches untested code as an opportun
 
 ## Further reading
 
-The concept is well documented in [Harness Engineering for Coding Agent Users](https://martinfowler.com/articles/harness-engineering.html) by Birgitta Böckeler at Thoughtworks — published April 2026 and worth reading in full. It goes deeper into guides vs. sensors, computational vs. inferential controls, harness templates, and the role of the human in steering the whole system.
+The concept is well documented in [Harness Engineering for Coding Agent Users](https://martinfowler.com/articles/harness-engineering.html) by Birgitta Böckeler at Thoughtworks — published 2026 and worth reading in full. It goes deeper into guides vs. sensors, computational vs. inferential controls, harness templates, and the role of the human in steering the whole system.
 
 The [OpenAI harness engineering piece](https://openai.com/index/harness-engineering/) is also worth reading — it documents what their harness looks like in practice: layered architecture enforced by custom linters and structural tests, and recurring sweeps that scan for drift and have agents suggest fixes.
 
