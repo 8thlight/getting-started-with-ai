@@ -22,7 +22,7 @@ The amount of text a model can "see" at once — your conversation history, any 
 *Example: If you share a large file and have a long conversation about it, you may notice the model forgetting details from earlier as you get further in.*
 
 ### Token
-The unit a model uses to process text — roughly three to four characters, or about three-quarters of a word. Models don't read words the way humans do; they break everything into tokens first. This matters practically because model pricing is usually measured in tokens, and context windows are measured in tokens too.
+The unit a model uses to process text — roughly four characters, or about three-quarters of a word. Models don't read words the way humans do; they break everything into tokens first. This matters practically because model pricing is usually measured in tokens, and context windows are measured in tokens too.
 
 *Example: "AI is moving fast" is roughly 5 tokens.*
 
@@ -39,7 +39,7 @@ Giving a model accurate, specific information to work from — rather than relyi
 ### Fine-tuning
 Training a model further on a specific dataset to specialize its behavior. The base model learns general language patterns; fine-tuning teaches it to behave differently for a specific use case — like always responding in a certain format, or understanding domain-specific terminology. Most developers won't need to fine-tune a model.
 
-*When it comes up: Fine-tuning is sometimes proposed as a solution to hallucination or inconsistency. Often, good prompting and grounding gets you further with less effort.*
+*When it comes up: Fine-tuning is sometimes proposed as a solution to hallucination or inconsistency. For many use cases, good prompting and grounding gets you further with less effort — but there are legitimate cases for it, particularly when consistent output format or domain-specific vocabulary matters.*
 
 ---
 
@@ -142,7 +142,7 @@ A markdown file that Claude Code reads at the start of every session to understa
 ### Skills (Claude Code)
 Reusable, composable capabilities you can add to Claude Code — like plugins. A skill might handle a specific workflow (running a QA pass, creating a pull request, formatting code to a style guide). Skills can be shared across projects and teams.
 
-*See [Skills.sh](https://skills.sh) for the broader ecosystem, [Superpowers](https://github.com/obra/superpowers) for a full agentic development workflow built on skills (120k stars, installable directly into Claude Code), and the [8th Light Awesome AI Prompts](https://github.com/8thlight/awesome-ai-prompts) for our internal collection.*
+*See [Skills.sh](https://skills.sh) for the broader ecosystem, [Superpowers](https://github.com/obra/superpowers) for a full agentic development workflow built on composable skills (installable directly into Claude Code), and the [8th Light Awesome AI Prompts](https://github.com/8thlight/awesome-ai-prompts) for our internal collection.*
 
 ### Hooks (Claude Code)
 Scripts that run automatically at specific points in a Claude Code session — before a tool call, after a response, on session start. Hooks let you enforce rules, log activity, run validations, or trigger external systems. They're how you add guardrails and automation to agentic workflows.
@@ -150,7 +150,9 @@ Scripts that run automatically at specific points in a Claude Code session — b
 *Example: A hook that runs your linter after every file edit, so Claude Code always gets immediate feedback on whether its changes pass. For a practical safety application, see [claude-code-safety-net](https://github.com/kenryu42/claude-code-safety-net) — a hook that catches destructive git and filesystem commands before they execute.*
 
 ### LangChain
-A framework for building applications with LLMs. It provides abstractions for common patterns — chaining prompts together, connecting to tools and data sources, building agents. For many use cases, calling the model API directly is simpler.
+A framework for building applications with LLMs. It provides abstractions for common patterns — chaining prompts together, connecting to tools and data sources, building agents.
+
+*Worth knowing: LangChain adds abstraction on top of direct API calls. For many use cases, calling the API directly is simpler — LangChain is most useful when your workflow is complex enough to benefit from the structure.*
 
 *Learning resources: [LangChain Academy](https://academy.langchain.com) has free courses.*
 
