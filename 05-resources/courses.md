@@ -2,15 +2,13 @@
 
 ## Anthropic Academy
 
-8th Light has a Claude subscription — Anthropic Academy courses are included.
+8th Light has a Claude subscription — Anthropic Academy courses are included. Browse the full catalog at [anthropic.skilljar.com](https://anthropic.skilljar.com).
 
 **Recommended starting points:**
-- [Claude 101](https://anthropic.skilljar.com) — using Claude for everyday work tasks. Good first stop if you're new to Claude.
-- [Claude Code in Action](https://anthropic.skilljar.com) — integrating Claude Code into your development workflow. Start here for Path A.
-- [AI Fluency](https://anthropic.skilljar.com) — working with AI systems effectively, efficiently, ethically, and safely.
-- [Building with the Claude API](https://anthropic.skilljar.com) — the full spectrum of working with Anthropic models via the API. Start here for Path B.
-
-Full catalog: [anthropic.skilljar.com](https://anthropic.skilljar.com)
+- **Claude 101** — using Claude for everyday work tasks. Good first stop if you're new to Claude.
+- **Claude Code in Action** — integrating Claude Code into your development workflow. Start here for Path A.
+- **AI Fluency** — working with AI systems effectively, efficiently, ethically, and safely.
+- **Building with the Claude API** — the full spectrum of working with Anthropic models via the API. Start here for Path B.
 
 ---
 
@@ -27,7 +25,6 @@ Full catalog: [academy.langchain.com](https://academy.langchain.com)
 8th Light has an O'Reilly subscription — all of these are available at no extra cost.
 
 **For Path A (AI-assisted development):**
-- *AI Engineering* by Chip Huyen — building applications with foundation models, evaluation, and the new AI stack
 
 **For Path B (building AI applications):**
 - *Building Applications with AI Agents* — agentic frameworks (LangGraph, AutoGen, CrewAI), model selection, real-world workflows
