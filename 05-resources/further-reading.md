@@ -6,17 +6,17 @@ Articles, repos, and other resources worth knowing about. Organized by topic.
 
 ## AI-assisted development
 
-**[Harness Engineering for Coding Agent Users](https://martinfowler.com/articles/harness-engineering.html)** — Birgitta Böckeler, Thoughtworks (April 2026)
+**[Harness Engineering for Coding Agent Users](https://martinfowler.com/articles/harness-engineering.html)** — Birgitta Böckeler, Thoughtworks (2026)
 The definitive piece on building feedback infrastructure for coding agents. Covers guides vs. sensors, computational vs. inferential controls, harness templates, and the role of the human in steering the system.
 
 **[OpenAI Harness Engineering](https://openai.com/index/harness-engineering/)**
 How OpenAI's team built their harness: layered architecture enforced by custom linters and structural tests, recurring sweeps that scan for drift, and their conclusion that the hardest challenges are now about designing environments and feedback loops.
 
-**[Context Engineering for Coding Agents](https://martinfowler.com/articles/exploring-gen-ai/context-engineering-coding-agents.html)** — Birgitta Böckeler, Thoughtworks (February 2026)
+**[Context Engineering for Coding Agents](https://martinfowler.com/articles/exploring-gen-ai/context-engineering-coding-agents.html)** — Birgitta Böckeler, Thoughtworks (2026)
 A primer on the features Claude Code and other tools provide for shaping agent context — CLAUDE.md, rules, skills, subagents, hooks — and how to think about them strategically.
 
 **[Folding Context](https://newsletter.squishy.computer/p/folding-context)**
-On managing context windows in long agentic sessions. Referenced in the March 2026 Vibe-to-Value meeting.
+On managing context windows in long agentic sessions.
 
 ---
 
@@ -25,7 +25,7 @@ On managing context windows in long agentic sessions. Referenced in the March 20
 **[Spec-Driven Development with AI — spec-kit](https://github.com/github/spec-kit/blob/main/spec-driven.md)** — GitHub
 GitHub's approach to SDD, including the concept of a "constitutional foundation" for enforcing architectural discipline.
 
-**[Understanding Spec-Driven Development: Kiro, spec-kit, and Tessl](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)** — Birgitta Böckeler, Thoughtworks (October 2025)
+**[Understanding Spec-Driven Development: Kiro, spec-kit, and Tessl](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)** — Birgitta Böckeler, Thoughtworks (2025)
 An honest evaluation of three SDD tools with observations on what works, what doesn't, and open questions about real-world applicability.
 
 ---
@@ -33,7 +33,7 @@ An honest evaluation of three SDD tools with observations on what works, what do
 ## Agentic workflows
 
 **[Yaks](https://github.com/mattwynne/yaks)**
-An iterative, emergent shared TODO list for humans and robots. Referenced in the March 2026 Vibe-to-Value meeting.
+An iterative, emergent shared TODO list for humans and robots.
 
 **[Stripe Minions](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents)**
 Stripe's write-up on their one-shot end-to-end coding agents, including how they use pre-push hooks and shift feedback left.

@@ -51,7 +51,7 @@ The `/context` command in Claude Code shows you what's currently taking up space
 
 Context engineering sits between prompt engineering and harness engineering. Prompt engineering shapes individual requests. Harness engineering builds the feedback infrastructure. Context engineering shapes the environment the agent operates in across an entire session or project.
 
-All three are worth thinking about separately even though they overlap in practice.
+All three are distinct even though they overlap in practice.
 
 ---
 
@@ -63,6 +63,6 @@ Despite the name, this isn't really engineering in the traditional sense — the
 
 ## Further reading
 
-- [Context Engineering for Coding Agents](https://martinfowler.com/articles/exploring-gen-ai/context-engineering-coding-agents.html) — Birgitta Böckeler, Thoughtworks (February 2026)
+- [Context Engineering for Coding Agents](https://martinfowler.com/articles/exploring-gen-ai/context-engineering-coding-agents.html) — Birgitta Böckeler, Thoughtworks (2026)
 - [Claude Code memory documentation](https://code.claude.com/docs/en/memory)
 - [Claude Code skills documentation](https://code.claude.com/docs/en/skills)

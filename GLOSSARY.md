@@ -46,7 +46,7 @@ Training a model further on a specific dataset to specialize its behavior. The b
 ## Tools and Interfaces
 
 ### Claude
-Anthropic's AI assistant — the primary AI tool at 8th Light. Available as a chat interface at claude.ai, via API for building applications, and via Claude Code for development workflows. Claude is known for its large context window, strong reasoning, and safety focus. A good starting point for most tasks.
+Anthropic's AI assistant — the primary AI tool at 8th Light. Available as a chat interface at claude.ai, via API for building applications, and via Claude Code for development workflows. Claude is known for its large context window, strong reasoning, and safety focus. The primary AI tool at 8th Light.
 
 *Get access: Email software@8thlight.com.*
 
@@ -74,7 +74,7 @@ An agent is an AI model that doesn't just respond to a single prompt — it take
 
 *Example: Claude Code is an agent. You tell it "add tests for the payment module" and it reads the existing code, writes tests, runs them, sees which ones fail, fixes them, and reports back — without you directing each step.*
 
-*Worth knowing: Agents can go wrong in non-obvious ways. Giving an agent the ability to take actions (write files, run commands, call APIs) means mistakes can have real consequences. Good agentic workflows include human checkpoints and clear scope boundaries.*
+*Agents can go wrong in non-obvious ways. Giving an agent the ability to take actions (write files, run commands, call APIs) means mistakes can have real consequences. Good agentic workflows include human checkpoints and clear scope boundaries.*
 
 ### RAG (Retrieval-Augmented Generation)
 A pattern for giving a model access to a large body of knowledge without fine-tuning. Instead of trying to train the model on all your data, you store that data separately, retrieve the relevant pieces at query time, and include them in the prompt. The model uses what it's given to answer — grounded in your actual content.
@@ -132,7 +132,7 @@ AI models whose weights are publicly released — meaning anyone can download an
 
 *Data privacy note: Before submitting any code, data, or content to any AI model — open source or otherwise — understand that model's data handling policies. When working with proprietary or sensitive information, check what's acceptable before you paste anything in. When in doubt, ask.*
 
-*Worth knowing: "Open source" in the AI world varies — some models are free to use but have restrictions on commercial use. Check the license. Safety properties also vary widely.*
+*"Open source" in the AI world varies — some models are free to use but have restrictions on commercial use. Check the license. Safety properties also vary widely.*
 
 ### CLAUDE.md
 A markdown file that Claude Code reads at the start of every session to understand your project. You put things in it like coding conventions, architecture decisions, commands to know, and things to avoid. It's how you give Claude persistent context about your codebase without repeating yourself every session.
@@ -152,7 +152,7 @@ Scripts that run automatically at specific points in a Claude Code session — b
 ### LangChain
 A framework for building applications with LLMs. It provides abstractions for common patterns — chaining prompts together, connecting to tools and data sources, building agents.
 
-*Worth knowing: LangChain adds abstraction on top of direct API calls. For many use cases, calling the API directly is simpler — LangChain is most useful when your workflow is complex enough to benefit from the structure.*
+*LangChain adds abstraction on top of direct API calls. For many use cases, calling the API directly is simpler — LangChain is most useful when your workflow is complex enough to benefit from the structure.*
 
 *Learning resources: [LangChain Academy](https://academy.langchain.com) has free courses.*
 
