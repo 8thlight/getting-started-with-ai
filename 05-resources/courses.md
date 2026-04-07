@@ -24,9 +24,6 @@ Full catalog: [academy.langchain.com](https://academy.langchain.com)
 
 8th Light has an O'Reilly subscription — all of these are available at no extra cost.
 
-**For Path A (AI-assisted development):**
-
-**For Path B (building AI applications):**
 - *AI Engineering* by Chip Huyen — building applications with foundation models, evaluation, and the new AI stack
 - *Building Applications with AI Agents* — agentic frameworks (LangGraph, AutoGen, CrewAI), model selection, real-world workflows
 - *AI Agents: The Definitive Guide* — design, deploy, and maintain autonomous LLM agents; covers MCP, tool governance, multi-agent patterns
