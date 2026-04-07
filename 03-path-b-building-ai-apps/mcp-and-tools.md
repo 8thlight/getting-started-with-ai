@@ -52,7 +52,7 @@ If you're building an application, MCP lets you expose your own data and service
 
 Common patterns:
 
-**Database access** — an MCP server that exposes query capabilities lets a model read from your database to answer questions, generate reports, or check state before taking action.
+**Database access** — wrap your database in an MCP server and a model can query it directly to answer questions, generate reports, or check state before taking action.
 
 **Internal tooling** — wrapping internal APIs as MCP servers lets agents interact with your systems the same way humans do through GUIs.
 
