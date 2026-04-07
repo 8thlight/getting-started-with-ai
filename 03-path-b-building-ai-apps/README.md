@@ -27,7 +27,7 @@ The field moves fast and the tooling changes often. The concepts here — RAG, t
 
 ## Before you start
 
-This path assumes you're comfortable building and deploying services. If you haven't read through the [Glossary](../GLOSSARY.md) yet, it's worth a pass first — the terminology gets used heavily here.
+If you haven't read through the [Glossary](../GLOSSARY.md) yet, do that first — the terminology gets used heavily here.
 
 ---
 

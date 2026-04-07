@@ -29,7 +29,7 @@ What varies is what the agent can observe, what actions it can take, and how muc
 - You want parallel execution — multiple agents working simultaneously on different pieces
 - You want a second opinion — a reviewer agent checking the work of an implementer agent
 
-Multi-agent systems are more capable and harder to build and debug. Start single-agent and move to multi-agent when you have a specific reason to.
+Multi-agent systems add moving parts. Start with a single agent and move to multi-agent when you have a specific reason — more context than fits in one window, parallel execution, or specialized roles.
 
 ---
 

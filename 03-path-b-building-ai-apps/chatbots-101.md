@@ -42,7 +42,7 @@ They're often the wrong answer when the user just needs to find something (searc
 
 ## Before you ship
 
-A few things worth sorting out before putting a chatbot in front of users:
+Before putting a chatbot in front of users:
 
 - **What happens when it's wrong?** It will be. How will users know, and what can they do?
 - **What's the fallback?** If the model is unavailable or returns something unusable, what does the user see?

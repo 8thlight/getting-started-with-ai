@@ -50,7 +50,7 @@ the tests require.
 [paste the tests]
 ```
 
-Run the tests yourself to verify. Don't rely on Session 2's report.
+Verify the tests pass — don't take Session 2's word for it. A session can report success while having quietly modified a test or written one that passes trivially. Check the actual test output.
 
 ---
 
