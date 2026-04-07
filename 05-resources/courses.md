@@ -2,7 +2,7 @@
 
 ## Anthropic Academy
 
-8th Light has a Claude subscription — Anthropic Academy courses are included. Browse the full catalog at [anthropic.skilljar.com](https://anthropic.skilljar.com).
+8th Light has a Claude subscription — Anthropic Academy courses are included. Find all of the following at [anthropic.skilljar.com](https://anthropic.skilljar.com).
 
 **Recommended starting points:**
 - **Claude 101** — using Claude for everyday work tasks. Good first stop if you're new to Claude.
