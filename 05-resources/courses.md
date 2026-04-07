@@ -27,9 +27,10 @@ Full catalog: [academy.langchain.com](https://academy.langchain.com)
 **For Path A (AI-assisted development):**
 
 **For Path B (building AI applications):**
+- *AI Engineering* by Chip Huyen — building applications with foundation models, evaluation, and the new AI stack
 - *Building Applications with AI Agents* — agentic frameworks (LangGraph, AutoGen, CrewAI), model selection, real-world workflows
 - *AI Agents: The Definitive Guide* — design, deploy, and maintain autonomous LLM agents; covers MCP, tool governance, multi-agent patterns
 - *Learning LangChain* by Mayo Oshin & Nuno Campos — building AI apps with LangChain and LangGraph
 - *Building AI Agents with LLMs, RAG, and Knowledge Graphs* — hands-on guide combining LLMs, RAG pipelines, and knowledge graphs
 
-Browse more: [O'Reilly AI & ML shelf](https://www.oreilly.com/library/view/temporary-access/)
+Browse more at [oreilly.com](https://www.oreilly.com) — search for AI or LLM titles in the catalog.

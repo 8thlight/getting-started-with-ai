@@ -38,7 +38,7 @@ The SDD space is evolving fast. A few tools worth knowing about:
 
 **[spec-kit](https://github.com/github/spec-kit)** — GitHub's open source SDD toolkit. Works with slash commands in Claude Code and other coding assistants. Creates a structured set of spec files (requirements, design, tasks) per feature. More involved than writing a spec manually, but good for larger features.
 
-**[Kiro](https://kiro.dev/)** — a VS Code-based tool that guides you through Requirements → Design → Tasks. Lightweight and opinionated.
+**[Kiro](https://kiro.dev/)** — a VS Code-based tool from Amazon that guides you through Requirements → Design → Tasks. Lightweight and opinionated.
 
 **Superpowers** — the `brainstorming` and `writing-plans` skills cover much of what SDD does, without calling it SDD. Worth trying if you're already using Superpowers before introducing a separate tool.
 
