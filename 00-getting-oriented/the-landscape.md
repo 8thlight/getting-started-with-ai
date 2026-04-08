@@ -4,7 +4,7 @@ A quick orientation to how the pieces fit together.
 
 ---
 
-## What an LLM actually is
+## What an LLM is
 
 An LLM (Large Language Model) is a model trained on a large corpus of text to predict what comes next in a sequence. The surprising part is that useful behavior — reasoning, code generation, summarization, conversation — emerges from doing that one task at enormous scale.
 
@@ -71,7 +71,7 @@ This is why things like CLAUDE.md files, hooks, and harness engineering exist. T
 
 ## Which path is yours?
 
-Two broad things you might want to do with AI as a developer:
+Two broad things you might want to do with AI:
 
 **Use AI while you work** — You want to write better code faster, get unstuck more easily, and stop context-switching to Google. Start with [Path A — AI-Assisted Development](../02-path-a-assisted-development/README.md).
 
