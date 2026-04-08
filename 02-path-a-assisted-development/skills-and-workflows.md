@@ -8,7 +8,7 @@ Skills are reusable, installable capabilities for Claude Code — like plugins f
 
 A skill is a Markdown file with instructions that Claude Code loads when relevant. Skills live in your `.claude/` directory at the project or user level.
 
-The difference from CLAUDE.md: CLAUDE.md gives Claude Code standing context about your project. Skills give it specific, reusable procedures for specific tasks. A CLAUDE.md might say "we use RSpec for testing." A skill for writing tests tells it exactly how to go about that.
+The difference from `CLAUDE.md`: `CLAUDE.md` gives Claude Code standing context about your project. Skills give it specific, reusable procedures for specific tasks. A `CLAUDE.md` might say "we use RSpec for testing." A skill for writing tests tells it exactly how to go about that.
 
 You can combine skills too — a workflow skill (how to implement a feature) with a review skill (how to check the result) and a documentation skill (how to write it up), each doing one thing, invoked in sequence.
 
