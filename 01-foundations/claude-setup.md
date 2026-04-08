@@ -1,9 +1,5 @@
 # Setup
 
-Two things to set up: a browser interface (zero install) and Claude Code in your terminal (one command).
-
----
-
 ## Claude in the browser
 
 Go to [claude.ai](https://claude.ai) and sign in with your 8th Light Google account or the credentials from your Claude access request. This is your starting point for everything in the [first steps guide](../00-getting-oriented/first-steps.md).
