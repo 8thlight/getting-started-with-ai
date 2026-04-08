@@ -18,41 +18,7 @@ Sign in with the same credentials. The chat experience is identical to the brows
 
 Claude Code runs in your terminal and works directly against your codebase. You'll need a Claude Pro account — reach out to `software@8thlight.com` if you don't have one.
 
-### Install
-
-The native installer is the recommended method. No Node.js required.
-
-**Mac / Linux:**
-```bash
-curl -fsSL https://claude.ai/install.sh | sh
-```
-
-**Windows (PowerShell):**
-```powershell
-irm https://claude.ai/install.ps1 | iex
-```
-
-Verify it worked:
-```bash
-claude --version
-```
-
-### Authenticate
-
-Run `claude` in your terminal and follow the browser prompts to connect your account. One-time step.
-
-### First session
-
-Navigate to a project directory and start Claude Code:
-
-```bash
-cd your-project
-claude
-```
-
-Claude Code reads your project structure on startup. Try asking it to explain the codebase, write a test, or walk through an unfamiliar file.
-
-Review what Claude Code does before approving commands or file changes. Run `claude doctor` for configuration issues.
+Install and authenticate following the [official Claude Code setup guide](https://docs.anthropic.com/en/docs/claude-code/getting-started). Run `claude doctor` if anything seems broken.
 
 ---
 
@@ -85,21 +51,7 @@ Keep it under 200 lines. Longer files dilute adherence. Break detailed rules int
 
 ## MCP for Claude Code
 
-Claude Code supports MCP servers too, not just Claude Desktop. To connect GitHub from the terminal:
-
-```bash
-claude mcp add github -- npx -y @modelcontextprotocol/server-github
-```
-
-Set your GitHub personal access token:
-
-```bash
-export GITHUB_TOKEN=your_token_here
-```
-
-Once connected, Claude Code can query repos, summarize PRs, and look up issues without leaving your terminal session. Run `claude mcp list` to see what's configured.
-
-For a full list of available MCP servers, see [mcp-and-tools.md](../03-path-b-building-ai-apps/mcp-and-tools.md).
+Claude Code supports MCP servers too, not just Claude Desktop. See [mcp-and-tools.md](../03-path-b-building-ai-apps/mcp-and-tools.md) for available servers and setup.
 
 ---
 
@@ -107,14 +59,7 @@ For a full list of available MCP servers, see [mcp-and-tools.md](../03-path-b-bu
 
 Hooks are scripts that run automatically at specific points in a Claude Code session — before a tool call, after a response, on session start. They're how you add guardrails and automation without manual intervention.
 
-A practical first hook to install: [claude-code-safety-net](https://github.com/kenryu42/claude-code-safety-net), which should catch destructive git and filesystem commands before they run. Worth installing early, especially on projects with real stakes.
-
-```bash
-/plugin marketplace add kenryu42/cc-marketplace
-/plugin install safety-net@cc-marketplace
-```
-
-*The plugin installation syntax may change as the tooling evolves. Check the [claude-code-safety-net repo](https://github.com/kenryu42/claude-code-safety-net) for current install instructions.*
+A practical first hook: [claude-code-safety-net](https://github.com/kenryu42/claude-code-safety-net) catches destructive git and filesystem commands before they run. See the repo for current install instructions.
 
 See the [Hooks entry in the glossary](../GLOSSARY.md#hooks-claude-code) for more on what hooks can do.
 
