@@ -7,7 +7,7 @@ This path is about using AI while you code. [Path B](../03-path-b-building-ai-ap
 ## What this path covers
 
 - **[Claude Code basics](./claude-code-basics.md)** — getting your first real session running, key commands, and how to think about working with an agent vs. a chat window
-- **[Harness engineering](./harness-engineering.md)** — building the feedback infrastructure that makes agents reliable rather than unpredictable
+- **[Harness engineering](../approaches/harness-engineering.md)** — building the feedback infrastructure that makes agents reliable rather than unpredictable
 - **[Skills and workflows](./skills-and-workflows.md)** — installable skills, the Superpowers framework, and how to build reusable workflows for your team
 - **[Best practices](./best-practices.md)** — patterns, observations, and lessons including TDD with agents
 
