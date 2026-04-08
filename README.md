@@ -33,7 +33,7 @@ Throughout the guide, **Level up** sections point to advanced topics.
 ## Where to go when you're stuck
 
 - **#ai-explorers** on Slack — the main channel for questions, discoveries, and discussion
-- **Vibe-to-Value: AI in the Open** — our biweekly AI meeting, open to everyone, hosted by Travis Frisinger (Head of Agentic AI). Check the 8th Light Global Events calendar for the next one.
+- **Vibe-to-Value: AI in the Open** — biweekly AI meeting, open to everyone, hosted by Travis Frisinger (Head of Agentic AI). Check the 8th Light Global Events calendar for the next one.
 - **[AI at 8th Light](https://8thlight.slack.com/docs/T026MULUJ/F0AL4HPVCGZ)** — the Slack Canvas with tools, access info, courses, and who to talk to about specific topics
 
 ---
