@@ -26,8 +26,6 @@ Tools can be anything with a well-defined interface: database queries, API calls
 
 MCP is a protocol that standardizes how models connect to tools and data sources. Instead of writing a custom integration every time you want to connect a model to a new service, you use an MCP server — a small program that exposes a service's capabilities in a format any MCP-compatible model can use.
 
-This matters for a few reasons:
-
 **Reusability** — MCP servers built for one tool work with any MCP-compatible model or agent. You build once, use anywhere.
 
 **Ecosystem** — there's a growing library of pre-built MCP servers for common services: GitHub, Slack, databases, filesystems, Jira, Google Drive, and more. You often don't have to build from scratch.
@@ -52,7 +50,7 @@ If you're building an application, MCP lets you expose your own data and service
 
 Common patterns:
 
-**Database access** — an MCP server that exposes query capabilities lets a model read from your database to answer questions, generate reports, or check state before taking action.
+**Database access** — wrap your database in an MCP server and a model can query it directly to answer questions, generate reports, or check state before taking action.
 
 **Internal tooling** — wrapping internal APIs as MCP servers lets agents interact with your systems the same way humans do through GUIs.
 
@@ -67,7 +65,7 @@ Tool use makes sense when:
 - The task requires taking an action in an external system
 - The information changes frequently enough that pre-loading it would be stale
 
-It adds complexity — you're now managing tool definitions, execution, error handling, and results — so it's worth asking whether a simpler approach (a well-grounded prompt, a RAG pipeline) would get you there first.
+It adds complexity — tool definitions, execution, error handling, and results. Try a well-grounded prompt or RAG pipeline first.
 
 ---
 

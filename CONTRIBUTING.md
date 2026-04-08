@@ -8,12 +8,12 @@ This guide is a living document. If something is missing, outdated, or wrong —
 
 This repo follows a standard PR workflow.
 
-1. Fork or branch from `main`
+1. Branch from `main`
 2. Make your changes
 3. Open a PR with a short description of what you changed and why
 4. Someone with merge access will review
 
-For small fixes (typos, broken links, outdated information), just open the PR directly. For larger additions or structural changes, it's worth opening an issue or raising it in #ai-explorers first so you're not writing something that conflicts with work already in progress.
+For small fixes, open a PR directly. For larger changes, open an issue or discuss in #ai-explorers first to avoid conflicts.
 
 ---
 
@@ -23,9 +23,6 @@ The AI tooling landscape moves fast. A few things that help keep the guide from 
 
 - If you notice something is outdated, flag it with a comment in the PR or open an issue — even if you can't fix it yourself
 - When tools or APIs change, update the relevant doc and note the date in the commit message
-- Placeholder links (`link`, `link-to-canvas`) should be replaced as soon as the real URLs are known
-
-**Review cadence:** A quick review pass at the start of each month's first Vibe-to-Value meeting. If you want something reviewed before then, ping in #ai-explorers.
 
 ---
 

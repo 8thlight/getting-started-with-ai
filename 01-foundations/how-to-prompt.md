@@ -1,6 +1,6 @@
 # How to Prompt
 
-Prompting isn't a special skill — it's just communication. The same things that make a request clear to a colleague make it clear to Claude: context, specificity, and a sense of what "good" looks like.
+Prompting is a learnable skill. The same habits that make requests clear to colleagues work with Claude.
 
 ---
 
@@ -10,19 +10,19 @@ Prompting isn't a special skill — it's just communication. The same things tha
 
 Claude doesn't know your codebase, your project, or what you've already tried. The more relevant background you include upfront, the less it has to guess — and the less you have to correct.
 
-This doesn't mean writing paragraphs of preamble. It means including the things that would matter if you were handing this task to a new colleague: what you're working on, what constraints exist, what you've already ruled out.
+Include what would matter if you were handing this to a new colleague: what you're working on, what constraints exist, what you've already ruled out.
 
 **Be specific about what you want**
 
 Vague requests get vague responses. "Make this better" could mean a dozen things. "Refactor this function to be more readable — prefer smaller helper functions and clear variable names, don't change behavior" is much harder to misread.
 
-If you have a preference about format, length, or style, say so. Claude will follow reasonable instructions. If you find yourself repeating the same instructions across conversations, that's a sign it belongs in your `CLAUDE.md` file — see [CLAUDE.md in the glossary](../GLOSSARY.md#claudemd) for more.
+If you have a preference about format, length, or style, say so. Claude will generally follow reasonable instructions. If you find yourself repeating the same instructions across conversations, that's a sign it belongs in your `CLAUDE.md` file — see [CLAUDE.md in the glossary](../GLOSSARY.md#claudemd) for more.
 
-> **Level up:** The practice of deliberately shaping everything an agent sees — not just individual prompts — is called context engineering. See [context-engineering.md](../approaches/context-engineering.md).
+> **Level up:** Context engineering shapes the entire environment the agent sees, not just individual prompts. See [context-engineering.md](../approaches/context-engineering.md).
 
 **Iterate, don't restart**
 
-If the first response isn't right, push back in the same conversation rather than starting over. Claude carries everything from earlier in the current conversation — use that rather than starting over with a fresh prompt.
+If the first response isn't right, push back in the same conversation rather than starting over. Claude carries the full conversation history — use that context to correct and refine rather than re-prompting from scratch.
 
 **Tell it when something is wrong**
 

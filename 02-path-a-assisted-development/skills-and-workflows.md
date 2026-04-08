@@ -8,7 +8,7 @@ Skills are reusable, installable capabilities for Claude Code — like plugins f
 
 A skill is a Markdown file with instructions that Claude Code loads when relevant. Skills live in your `.claude/` directory at the project or user level.
 
-The difference from CLAUDE.md: CLAUDE.md gives Claude Code standing context about your project. Skills give it specific, reusable procedures for specific tasks. A CLAUDE.md might say "we use RSpec for testing." A skill for writing tests tells it exactly how to go about that.
+The difference from `CLAUDE.md`: `CLAUDE.md` gives Claude Code standing context about your project. Skills give it specific, reusable procedures for specific tasks. A `CLAUDE.md` might say "we use RSpec for testing." A skill for writing tests tells it exactly how to go about that.
 
 You can combine skills too — a workflow skill (how to implement a feature) with a review skill (how to check the result) and a documentation skill (how to write it up), each doing one thing, invoked in sequence.
 
@@ -28,7 +28,7 @@ A few places to look:
 
 ## Skills worth knowing about
 
-The ecosystem is growing. Here's what's solid as of now — check each repo for current install instructions.
+Here are some solid options — check each repo for current install instructions.
 
 **[Superpowers](https://github.com/obra/superpowers)** — a full development workflow built on composable skills. Covers spec, planning, TDD, subagent-driven implementation, code review, and git worktree management. Skills trigger automatically when relevant.
 
@@ -63,7 +63,7 @@ Keep it concise. Use bullet points for the details section.
 
 Invoke it with `/pr-description` in any session.
 
-You can write skills with Claude too — describe what you want the skill to do and ask it to draft the Markdown. Superpowers includes a `writing-skills` skill specifically for this if you want a more structured approach.
+You can write skills with Claude too — describe what you need and ask it to draft the Markdown, or use Superpowers' `writing-skills` skill for structure.
 
 The pattern works for anything you find yourself asking Claude Code to do repeatedly — code review checklists, documentation templates, deployment runbooks, onboarding tasks for new repos.
 
@@ -71,7 +71,7 @@ The pattern works for anything you find yourself asking Claude Code to do repeat
 
 ## Workflow systems vs. individual skills
 
-Some skill collections (Superpowers, dev-skills) are workflow systems — they enforce a sequence and expect you to work through it. Individual skills are more like tools you reach for when needed. Workflow systems give you more consistency. Individual skills give you more flexibility. It depends on how you work.
+Some skill collections (Superpowers, dev-skills) are workflow systems — they enforce a sequence and expect you to work through it. Individual skills are more like tools you reach for when needed. Workflow systems give you consistency. Individual skills give you flexibility.
 
 ---
 

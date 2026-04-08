@@ -7,15 +7,15 @@ This path is about using AI while you code. [Path B](../03-path-b-building-ai-ap
 ## What this path covers
 
 - **[Claude Code basics](./claude-code-basics.md)** — getting your first real session running, key commands, and how to think about working with an agent vs. a chat window
-- **[Harness engineering](./harness-engineering.md)** — building the feedback infrastructure that makes agents reliable rather than unpredictable
+- **[Harness engineering](../approaches/harness-engineering.md)** — building the feedback infrastructure that makes agents reliable rather than unpredictable
 - **[Skills and workflows](./skills-and-workflows.md)** — installable skills, the Superpowers framework, and how to build reusable workflows for your team
-- **[Best practices](./best-practices.md)** — patterns, observations, and things worth knowing including TDD with agents
+- **[Best practices](./best-practices.md)** — patterns, observations, and lessons including TDD with agents
 
 ---
 
 ## What to expect
 
-The skills that make you effective here are the same ones that make you effective working with other people: be clear about what you want, catch mistakes early, and know when to take the wheel yourself.
+Clarity, early error detection, and knowing when to intervene matter here as elsewhere.
 
 Agentic workflows surface the quality of your existing infrastructure. Good tests and clear conventions make Claude Code more useful. A messy codebase doesn't break it, but it can make the output less reliable.
 

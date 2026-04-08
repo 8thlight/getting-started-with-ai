@@ -56,7 +56,7 @@ Common options include pgvector (a Postgres extension, good if you're already on
 
 ## Chunking
 
-How you split documents into chunks matters. Smaller chunks are more precise in retrieval but lose surrounding context. Larger chunks preserve context but return more irrelevant content alongside what you need. Splitting on natural boundaries — paragraphs, sections — tends to work better than fixed token counts for structured documents.
+How you split documents into chunks matters. Smaller chunks are more precise in retrieval but lose surrounding context. Larger chunks preserve context but return more irrelevant content alongside what you need. Split on natural boundaries — paragraphs, sections — rather than fixed token counts.
 
 Storing metadata alongside chunks (document title, date, section, URL) lets you filter before or after retrieval, and powers source citations.
 
@@ -66,7 +66,7 @@ Storing metadata alongside chunks (document title, date, section, URL) lets you 
 
 Retrieval quality is often where RAG systems underperform. A few patterns that help:
 
-**Reranking** — after retrieving the top N chunks by similarity, use a reranker model to reorder them by actual relevance. Adds latency but improves quality.
+**Reranking** — use a reranker model to reorder retrieved chunks by actual relevance (adds latency).
 
 **Hybrid search** — combine vector similarity with keyword search. Catches cases where exact terms matter but semantic similarity alone doesn't surface the right chunk.
 

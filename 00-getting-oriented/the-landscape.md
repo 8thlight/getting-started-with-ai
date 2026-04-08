@@ -4,11 +4,11 @@ A quick orientation to how the pieces fit together.
 
 ---
 
-## What an LLM actually is
+## What an LLM is
 
 An LLM (Large Language Model) is a model trained on a large corpus of text to predict what comes next in a sequence. The surprising part is that useful behavior — reasoning, code generation, summarization, conversation — emerges from doing that one task at enormous scale.
 
-As a developer, the mental model that matters is this: **you're working with a stateless function.** You send in a context window — your prompt, conversation history, any files or instructions you've included — and you get back a completion. There's no memory between calls unless you build it. There's no understanding in the human sense, just very good pattern completion over a very large training set.
+As a developer, the mental model that matters is this: **you're working with a stateless function.** You send in a context window — your prompt, conversation history, any files or instructions you've included — and you get back a completion. There's no memory between calls unless you build it.
 
 The practical implication: the richer and more grounded your input, the better your output. Garbage in, garbage out still applies.
 
@@ -24,13 +24,13 @@ Most of what you'll do with AI fits into one of three modes:
 
 **API / building** — You call the model programmatically and build it into a product or workflow. This is how you make AI do something for your users — a chatbot, a document analyzer, a code reviewer, anything that runs without a human in the loop.
 
-These aren't mutually exclusive — chat for day-to-day work, Claude Code for development, and the API when building something. You'll likely use all three at different points.
+These three modes serve different purposes. Most developers use all three.
 
 ---
 
 ## How the tools layer
 
-Here's how everything relates — a diagram will live here, but the text version:
+Here's how everything relates:
 
 ```
 Foundation
@@ -53,10 +53,8 @@ Your application
 └── Built on top of any of the above
 ```
 
-Worth noting:
-
 - **The concepts here aren't Claude-specific.** This guide is Claude-first because it's 8th Light's primary tool, but the same ideas apply across models. Open source models like Llama and Mistral sit at the same layer and are worth knowing about, especially when data residency matters.
-- **MCP is what makes Claude Desktop powerful.** Without it, Claude Desktop is a chat window. With it, Claude can reach into your actual environment.
+- **MCP is what makes Claude Desktop more than a chat interface.** Without it, Claude Desktop is a capable chat client — file uploads, Projects, and all the standard Claude features. With it, Claude can reach into your actual environment: filesystem, GitHub, databases, Slack.
 - **You don't need LangChain to build with AI.** Many useful applications are just direct API calls with good prompts. LangChain and LangGraph are useful when your workflows get complex enough to need orchestration.
 
 ---
@@ -73,13 +71,11 @@ This is why things like CLAUDE.md files, hooks, and harness engineering exist. T
 
 ## Which path is yours?
 
-Two broad things you might want to do with AI as a developer:
+Two broad things you might want to do with AI:
 
 **Use AI while you work** — You want to write better code faster, get unstuck more easily, and stop context-switching to Google. Start with [Path A — AI-Assisted Development](../02-path-a-assisted-development/README.md).
 
 **Build something with AI** — You want to ship a feature or product that uses AI as a component: a chatbot, a RAG system, an automated workflow, an agentic pipeline. Start with [Path B — Building AI Applications](../03-path-b-building-ai-apps/README.md).
-
-Most people start with Path A and move into Path B as they get comfortable. At some point, knowing both will serve you well.
 
 ---
 

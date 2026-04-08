@@ -1,6 +1,6 @@
 # Glossary
 
-A quick reference for terms you'll run into. Definitions are intentionally plain — if you want to go deeper on any of these, the relevant sections of this guide will point you there.
+A quick reference for terms you'll run into.
 
 ---
 
@@ -22,14 +22,14 @@ The amount of text a model can "see" at once — your conversation history, any 
 *Example: If you share a large file and have a long conversation about it, you may notice the model forgetting details from earlier as you get further in.*
 
 ### Token
-The unit a model uses to process text — roughly three to four characters, or about three-quarters of a word. Models don't read words the way humans do; they break everything into tokens first. This matters practically because model pricing is usually measured in tokens, and context windows are measured in tokens too.
+The unit a model uses to process text — roughly four characters, or about three-quarters of a word. Models don't read words the way humans do; they break everything into tokens first. This matters practically because model pricing is usually measured in tokens, and context windows are measured in tokens too.
 
 *Example: "AI is moving fast" is roughly 5 tokens.*
 
 ### Hallucination
 When a model generates something that sounds confident and plausible but is factually wrong. This happens because models are pattern-matchers — they generate what seems likely to come next, not what is provably true. Hallucinations are more common with specific facts (dates, names, numbers, API signatures) than with general reasoning.
 
-*What to do about it: Don't treat model output as ground truth for things that are verifiable. Check facts, test generated code, and read what the model gives you rather than copy-pasting blindly.*
+*Verify facts, test generated code, and audit output before use.*
 
 ### Grounding
 Giving a model accurate, specific information to work from — rather than relying on what it learned during training. Grounding reduces hallucination and makes responses more relevant to your actual situation. Sharing relevant context — a file, a spec, a chunk of documentation — before asking a question is a form of grounding.
@@ -39,14 +39,14 @@ Giving a model accurate, specific information to work from — rather than relyi
 ### Fine-tuning
 Training a model further on a specific dataset to specialize its behavior. The base model learns general language patterns; fine-tuning teaches it to behave differently for a specific use case — like always responding in a certain format, or understanding domain-specific terminology. Most developers won't need to fine-tune a model.
 
-*When it comes up: Fine-tuning is sometimes proposed as a solution to hallucination or inconsistency. Often, good prompting and grounding gets you further with less effort.*
+*Fine-tuning addresses hallucination or inconsistency in some cases, but good prompting and grounding usually gets you further. Consider it when consistent output format or domain-specific vocabulary matters.*
 
 ---
 
 ## Tools and Interfaces
 
 ### Claude
-Anthropic's AI assistant — the primary AI tool at 8th Light. Available as a chat interface at claude.ai, via API for building applications, and via Claude Code for development workflows. Claude is known for its large context window, strong reasoning, and safety focus. A good starting point for most tasks.
+Anthropic's AI assistant and the primary AI tool at 8th Light. Available as a chat interface at claude.ai, via API for building applications, and via Claude Code for development workflows. Known for its large context window, strong reasoning, and safety focus.
 
 *Get access: Email software@8thlight.com.*
 
@@ -74,7 +74,7 @@ An agent is an AI model that doesn't just respond to a single prompt — it take
 
 *Example: Claude Code is an agent. You tell it "add tests for the payment module" and it reads the existing code, writes tests, runs them, sees which ones fail, fixes them, and reports back — without you directing each step.*
 
-*Worth knowing: Agents can go wrong in non-obvious ways. Giving an agent the ability to take actions (write files, run commands, call APIs) means mistakes can have real consequences. Good agentic workflows include human checkpoints and clear scope boundaries.*
+*Agents can go wrong in non-obvious ways. Giving an agent the ability to take actions (write files, run commands, call APIs) means mistakes can have real consequences. Good agentic workflows include human checkpoints and clear scope boundaries.*
 
 ### RAG (Retrieval-Augmented Generation)
 A pattern for giving a model access to a large body of knowledge without fine-tuning. Instead of trying to train the model on all your data, you store that data separately, retrieve the relevant pieces at query time, and include them in the prompt. The model uses what it's given to answer — grounded in your actual content.
@@ -130,9 +130,9 @@ The practice of deliberately shaping what an agent sees — the standing instruc
 ### Open Source Models
 AI models whose weights are publicly released — meaning anyone can download and run them. Examples include Meta's Llama series and Mistral. The main appeal is control: you can run them on your own infrastructure, so data never has to leave your environment. They typically require more setup and currently trail frontier models like Claude on capability.
 
-*Data privacy note: Before submitting any code, data, or content to any AI model — open source or otherwise — understand that model's data handling policies. When working with proprietary or sensitive information, check what's acceptable before you paste anything in. When in doubt, ask.*
+*Before submitting proprietary or sensitive data, understand the model's data handling policies.*
 
-*Worth knowing: "Open source" in the AI world varies — some models are free to use but have restrictions on commercial use. Check the license. Safety properties also vary widely.*
+*"Open source" in the AI world varies — some models are free to use but have restrictions on commercial use. Check the license. Safety properties also vary widely.*
 
 ### CLAUDE.md
 A markdown file that Claude Code reads at the start of every session to understand your project. You put things in it like coding conventions, architecture decisions, commands to know, and things to avoid. It's how you give Claude persistent context about your codebase without repeating yourself every session.
@@ -142,7 +142,7 @@ A markdown file that Claude Code reads at the start of every session to understa
 ### Skills (Claude Code)
 Reusable, composable capabilities you can add to Claude Code — like plugins. A skill might handle a specific workflow (running a QA pass, creating a pull request, formatting code to a style guide). Skills can be shared across projects and teams.
 
-*See [Skills.sh](https://skills.sh) for the broader ecosystem, [Superpowers](https://github.com/obra/superpowers) for a full agentic development workflow built on skills (120k stars, installable directly into Claude Code), and the [8th Light Awesome AI Prompts](https://github.com/8thlight/awesome-ai-prompts) for our internal collection.*
+*See [Skills.sh](https://skills.sh) for the broader ecosystem, [Superpowers](https://github.com/obra/superpowers) for a full agentic development workflow built on composable skills (installable directly into Claude Code), and the [8th Light Awesome AI Prompts](https://github.com/8thlight/awesome-ai-prompts) for our internal collection.*
 
 ### Hooks (Claude Code)
 Scripts that run automatically at specific points in a Claude Code session — before a tool call, after a response, on session start. Hooks let you enforce rules, log activity, run validations, or trigger external systems. They're how you add guardrails and automation to agentic workflows.
@@ -150,7 +150,9 @@ Scripts that run automatically at specific points in a Claude Code session — b
 *Example: A hook that runs your linter after every file edit, so Claude Code always gets immediate feedback on whether its changes pass. For a practical safety application, see [claude-code-safety-net](https://github.com/kenryu42/claude-code-safety-net) — a hook that catches destructive git and filesystem commands before they execute.*
 
 ### LangChain
-A framework for building applications with LLMs. It provides abstractions for common patterns — chaining prompts together, connecting to tools and data sources, building agents. For many use cases, calling the model API directly is simpler.
+A framework for building applications with LLMs. It provides abstractions for common patterns — chaining prompts together, connecting to tools and data sources, building agents.
+
+*LangChain adds abstraction on top of direct API calls. For many use cases, calling the API directly is simpler — LangChain is most useful when your workflow is complex enough to benefit from the structure.*
 
 *Learning resources: [LangChain Academy](https://academy.langchain.com) has free courses.*
 

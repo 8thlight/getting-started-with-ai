@@ -2,7 +2,7 @@
 
 Claude Code runs in your terminal and works directly in your project. It can read your files, run commands, write and edit code, manage git, and iterate — all without copying anything in or out of a chat window.
 
-Because Claude Code runs with your permissions on your machine, it's worth treating it with the same care you'd apply to any process running as you. When it asks permission to run a command or make a file change, read the prompt before approving. Clicking through without looking is the same as running those commands yourself. For higher-stakes projects, the [safety-net hook](https://github.com/kenryu42/claude-code-safety-net) should catch destructive git and filesystem commands before they execute — worth installing early.
+Claude Code runs with your permissions on your machine. Treat it accordingly — read prompts before approving commands or file changes.
 
 ---
 
@@ -15,7 +15,7 @@ cd your-project
 claude
 ```
 
-Claude Code reads your project structure on startup. If you have a `CLAUDE.md` file, it loads that too. Type tasks as you would describe them to a colleague.
+Claude Code reads your project structure on startup. If you have a `CLAUDE.md` file, it loads that too.
 
 To start with a specific task immediately:
 
@@ -39,11 +39,11 @@ The same principles from [how-to-prompt.md](../01-foundations/how-to-prompt.md) 
 
 **Tell it what not to do.** If there are files, patterns, or behaviors you don't want touched, say so upfront. Claude Code will work across your whole project unless you constrain it.
 
-That said, constraints given in a prompt aren't guaranteed to hold — especially as a session gets long and earlier instructions drift out of focus. For anything that really matters, don't rely on telling it once. Put hard constraints in your `CLAUDE.md` so they're loaded every session. For behaviors you need enforced at the tool level — blocking certain commands, restricting file access — use hooks or permission settings rather than trusting the model to remember. If you notice Claude Code doing something you told it not to, stop the session, check what changed, and add the constraint somewhere more durable.
+That said, constraints given in a prompt aren't guaranteed to hold — especially as a session gets long and earlier instructions drift out of focus. For anything that really matters, don't rely on telling it once. Put hard constraints in your `CLAUDE.md` so they're loaded every session. For behaviors you need enforced at the tool level — blocking certain commands, restricting file access — use hooks or permission settings rather than trusting the model to remember. If you notice Claude Code doing something you told it not to, check what changed and add the constraint somewhere more durable.
 
 > **Level up:** CLAUDE.md is one piece of a larger picture. See [context-engineering.md](../approaches/context-engineering.md) for how to think about everything an agent sees — rules files, skills, memory, hooks — as a system.
 
-**Review before it runs commands.** By default, Claude Code will ask for permission before running shell commands or making file changes. Pay attention to these prompts — don't just approve everything automatically.
+**Review before it runs commands.** By default, Claude Code will ask for permission before running shell commands or making file changes. Pay attention to these prompts — don't approve everything automatically.
 
 **Reference files explicitly.** You can use `@filename` to point Claude Code at specific files:
 
@@ -55,9 +55,7 @@ Review @src/auth/login.ts and tell me if there are any security concerns
 
 ## Reading its output
 
-Claude Code narrates what it's doing as it works. Get in the habit of reading this rather than skipping to the result. You'll catch wrong assumptions early — before they compound into larger problems.
-
-When it makes file changes, you'll see diffs. Review them the same way you'd review a PR from a colleague. Claude Code can be confidently wrong, especially around edge cases, business logic it doesn't have context for, and anything that requires knowledge outside the codebase.
+Claude Code narrates what it's doing as it works. When it makes file changes, you'll see diffs. Claude Code can be confidently wrong, especially around edge cases, business logic it doesn't have context for, and anything that requires knowledge outside the codebase.
 
 If something looks off, say so immediately:
 
@@ -68,8 +66,6 @@ That change will break the existing behavior for unauthenticated users — rever
 ---
 
 ## Key slash commands
-
-These are the ones worth knowing early:
 
 | Command | What it does |
 |---|---|
@@ -88,7 +84,7 @@ Run `/help` in any session to see the full list including any skills or plugins 
 
 ## When to let it run vs. when to step in
 
-Claude Code can work autonomously for stretches — especially on well-defined tasks in a codebase with good test coverage. But it's not hands-off by default, and it shouldn't be.
+Claude Code can work autonomously for stretches — especially on well-defined tasks in a codebase with good test coverage. But it's not hands-off by default.
 
 A few signals that it's time to step in:
 
@@ -103,7 +99,7 @@ The `/compact` command is useful when a session gets long — it summarizes the 
 
 ## Running it on an existing project for the first time
 
-If you're pointing Claude Code at a codebase for the first time, a good first session is orientation rather than implementation:
+On first use, run an orientation session before implementation:
 
 ```
 Read through this project and give me:
@@ -119,4 +115,4 @@ Then run `/init` to generate a `CLAUDE.md` based on what it learned. Review that
 
 ## What's next
 
-Once you're comfortable with a basic session, the next step is understanding how Claude Code fits into a test-driven workflow. Head to [tdd-with-agents.md](./tdd-with-agents.md).
+Once you're comfortable with a basic session, the next step is understanding how Claude Code fits into a test-driven workflow. Head to [best-practices.md](./best-practices.md#tdd).

@@ -21,13 +21,13 @@ That might mean a chatbot that answers questions about your product docs, a pipe
 
 Building AI applications uses familiar engineering patterns — APIs, data pipelines, tests, deployments — with a few new concerns layered on top. The model is a component in your system, not the whole system. How you connect it to data, how you handle its outputs, and how you keep it from doing things you don't want are the interesting problems.
 
-The field moves fast and the tooling changes often. The concepts here — RAG, tool use, agents — are worth learning regardless of how the tooling shifts.
+The concepts — RAG, tool use, agents — outlast the tooling.
 
 ---
 
 ## Before you start
 
-This path assumes you're comfortable building and deploying services. If you haven't read through the [Glossary](../GLOSSARY.md) yet, it's worth a pass first — the terminology gets used heavily here.
+If you haven't read through the [Glossary](../GLOSSARY.md) yet, do that first — the terminology gets used heavily here.
 
 ---
 
