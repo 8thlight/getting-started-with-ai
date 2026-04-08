@@ -2,8 +2,6 @@
 
 A practical guide to working with AI at 8th Light — as a tool in your development workflow, and as a component in the software you build.
 
-Start wherever makes sense for where you are.
-
 ---
 
 ## How to use this guide
