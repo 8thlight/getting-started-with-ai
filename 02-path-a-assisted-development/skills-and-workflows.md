@@ -63,7 +63,7 @@ Keep it concise. Use bullet points for the details section.
 
 Invoke it with `/pr-description` in any session.
 
-You can write skills with Claude too — describe what you need and ask it to draft the Markdown, or use Superpowers' `writing-skills` skill for structure.
+You can write skills with Claude too — describe what you need and ask it to draft the Markdown, or use Superpowers' `writing-plans` skill for structure.
 
 The pattern works for anything you find yourself asking Claude Code to do repeatedly — code review checklists, documentation templates, deployment runbooks, onboarding tasks for new repos.
 

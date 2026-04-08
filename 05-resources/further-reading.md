@@ -55,7 +55,7 @@ Core dev lifecycle skills for Claude Code: decompose → shape → plan → impl
 Methodology layer for human+agent teams: repo readiness audits, blast radius analysis, system health, retrospectives.
 
 **[claude-code-safety-net](https://github.com/kenryu42/claude-code-safety-net)**
-A Claude Code hook that should catch destructive git and filesystem commands before they execute.
+A Claude Code hook that catches destructive git and filesystem commands before they execute.
 
 **[Skills.sh](https://skills.sh)**
 The open skills ecosystem — community-contributed skills for Claude Code and other agents.

@@ -106,7 +106,7 @@ A structured workflow for tackling complex tasks with Claude Code. Instead of ju
 ### Harness Engineering
 An approach to AI-assisted development where you build testing and validation infrastructure — a "harness" — before letting agents work on your codebase. The idea is that agents are only as reliable as the feedback loops you give them. Good tests, linters, and CI checks let an agent verify its own work, which gives it a way to catch its own mistakes.
 
-*See [harness-engineering.md](./02-path-a-assisted-development/harness-engineering.md) and the resources section for further reading.*
+*See [harness-engineering.md](./approaches/harness-engineering.md) and the resources section for further reading.*
 
 ### Prompt Engineering
 The practice of writing and structuring prompts to get better results from AI models. This includes things like providing context, specifying format, giving examples, breaking complex tasks into steps, and knowing when to use a system prompt vs. a user message. It's less about magic tricks and more about clear communication.
