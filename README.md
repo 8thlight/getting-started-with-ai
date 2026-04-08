@@ -8,7 +8,7 @@ A practical guide to working with AI at 8th Light — as a tool in your developm
 
 This is a living document, which means it grows and changes as the field does and as 8th Lighters contribute their experience. If something is outdated or missing, open a PR.
 
-**If you have 15 minutes:** Read the [Glossary](./GLOSSARY.md). Knowing the vocabulary makes everything else faster.
+**If you have 15 minutes:** Read the [Glossary](./GLOSSARY.md). The terminology gets used throughout the guide.
 
 **If you have an hour:** Work through [The Landscape](./00-getting-oriented/the-landscape.md). You'll come away with a mental model of how all the pieces fit together and a concrete first action.
 
