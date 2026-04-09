@@ -30,7 +30,7 @@ A few places to look:
 
 Here are some solid options — check each repo for current install instructions.
 
-**[Superpowers](https://github.com/obra/superpowers)** — a full development workflow built on composable skills. Covers spec, planning, TDD, subagent-driven implementation, code review, and git worktree management. Skills trigger automatically when relevant.
+**[Superpowers](https://github.com/obra/superpowers)** — a full development workflow built on composable skills (useful if you want Claude Code to guide you through a structured process for writing and testing features). Covers spec, planning, TDD, subagent-driven implementation, code review, and git worktree management. Skills trigger automatically when relevant.
 
 **[dev-skills](https://github.com/teambrilliant/dev-skills)** — core dev lifecycle skills covering the full cycle from decomposing work through QA. Methodology-agnostic and good for teams that want individual pieces without a full workflow system.
 

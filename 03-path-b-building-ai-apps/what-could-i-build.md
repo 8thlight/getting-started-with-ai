@@ -124,6 +124,12 @@ A map of common AI application patterns — what they are, what they involve tec
 
 ---
 
+## Where to start if you're new to this
+
+If you're new to building with AI, start with the chatbot or document summarizer — they require the least infrastructure. You need an API key, a prompt, and a way to call the API. RAG and agentic patterns are more involved: RAG requires an embedding model, a vector database, and an ingestion pipeline; agents require careful tool design, error handling, and safety considerations. Get comfortable with the basics before layering in that complexity.
+
+---
+
 ## Something else
 
 These patterns cover a lot of ground but not everything. If what you're building doesn't fit neatly into one of the above, the underlying question is the same: what does the model need to see to do this well, and what do you need to do with its output?

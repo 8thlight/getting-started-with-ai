@@ -40,7 +40,7 @@ RAG solves this by fetching only what's relevant, when it's relevant. The model 
 
 An embedding is a vector — a list of numbers — that represents the meaning of a piece of text. The key property: similar meanings produce similar vectors. "How do I reset my password?" and "account recovery steps" will have vectors close to each other in the embedding space, even though they share no words.
 
-This is what makes semantic search work. You're not matching keywords — you're finding chunks that mean something similar to the query.
+This is what makes semantic search work — unlike keyword search, you're finding chunks that mean something similar to the query, not just ones that use the same words.
 
 Embedding models are separate from generation models. Anthropic recommends Voyage AI for embeddings; OpenAI and various open source options are also widely used. The embedding model you use for ingestion and the one you use at retrieval time must be the same — vectors from different models aren't comparable.
 
@@ -56,7 +56,7 @@ Common options include pgvector (a Postgres extension, good if you're already on
 
 ## Chunking
 
-How you split documents into chunks matters. Smaller chunks are more precise in retrieval but lose surrounding context. Larger chunks preserve context but return more irrelevant content alongside what you need. Split on natural boundaries — paragraphs, sections — rather than fixed token counts.
+How you split documents into chunks matters. Smaller chunks are more precise in retrieval but lose surrounding context. Larger chunks preserve context but return more irrelevant content alongside what you need. Split on natural boundaries — paragraphs, sections — rather than fixed token counts. Natural boundaries include paragraph breaks, section headers, and bullet points. Avoid splitting mid-sentence just because you hit a token limit.
 
 Storing metadata alongside chunks (document title, date, section, URL) lets you filter before or after retrieval, and powers source citations.
 
@@ -66,13 +66,13 @@ Storing metadata alongside chunks (document title, date, section, URL) lets you 
 
 Retrieval quality is often where RAG systems underperform. A few patterns that help:
 
-**Reranking** — use a reranker model to reorder retrieved chunks by actual relevance (adds latency).
+**Reranking** — use a reranker model to reorder retrieved chunks by actual relevance (adds latency). Reach for this when your initial retrieval is returning the right documents but ranking them in the wrong order — the most relevant chunk isn't making it into the top results.
 
-**Hybrid search** — combine vector similarity with keyword search. Catches cases where exact terms matter but semantic similarity alone doesn't surface the right chunk.
+**Hybrid search** — combine vector similarity with keyword search. Catches cases where exact terms matter but semantic similarity alone doesn't surface the right chunk. Use this when users frequently search for specific product names, error codes, or other precise terms that semantic search alone can miss.
 
-**Query expansion** — generate multiple variants of the user's query and retrieve for each. Useful when users phrase things in unexpected ways.
+**Query expansion** — generate multiple variants of the user's query and retrieve for each. Useful when users phrase things in unexpected ways, or when a single phrasing is likely to miss relevant content that a slightly different phrasing would catch.
 
-**Filtering** — if your documents have metadata, filter before retrieving to narrow the search space.
+**Filtering** — if your documents have metadata, filter before retrieving to narrow the search space. This is the cheapest improvement to reach for first — if you can filter by date, category, or document type before running vector search, do it.
 
 ---
 

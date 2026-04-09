@@ -2,6 +2,8 @@
 
 An agent is a model that takes a sequence of actions to accomplish a goal rather than responding to a single prompt. It observes, decides, acts, observes the result, and continues until the task is done or it needs human input.
 
+To make this concrete: an agent might read your calendar, check meeting room availability, book a room, and send an invite — all without asking you at each step. You give it the goal; it figures out the steps.
+
 A single agent with tools is the simplest version of this. Multi-agent systems — where multiple specialized agents coordinate, hand off work, or run in parallel — are more complex but handle problems that don't fit in a single context window or require different capabilities for different parts of the task.
 
 ---
@@ -43,6 +45,8 @@ Multi-agent systems add moving parts. Start with a single agent and move to mult
 
 **Supervisor** — a reviewer agent checks the work of worker agents before results are accepted. Adds a quality gate without requiring human review of every step.
 
+If you're not sure which pattern to use, start with sequential. It's the easiest to reason about and debug. Reach for parallel only when you have independent tasks that can genuinely run at the same time, and hierarchical only when you have clearly distinct domains that benefit from specialized subagents.
+
 ---
 
 ## LangGraph
@@ -56,6 +60,8 @@ See the [LangGraph documentation](https://langchain-ai.github.io/langgraph/) and
 ---
 
 ## Human-in-the-loop
+
+Human-in-the-loop means pausing the agent at key moments to get approval before continuing — important when mistakes are expensive or irreversible. Rather than letting an agent run to completion on its own, you build in checkpoints where a person can review what's about to happen and confirm or redirect.
 
 Fully autonomous agents are appealing but need careful design. The more consequential the actions an agent can take, the more important human checkpoints become.
 

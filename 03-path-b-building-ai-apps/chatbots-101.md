@@ -10,7 +10,19 @@ Every chatbot has the same core pieces:
 
 **A system prompt** — instructions that shape how the model behaves across the whole conversation. This is where you define the persona, set constraints, specify the output format, and inject any standing context the model needs. It's set at the start of every conversation.
 
-**Conversation history** — the back-and-forth so far. You pass this to the model on every turn so it can maintain context. The model has no memory between API calls — conversation history is yours to manage.
+**Conversation history** — the back-and-forth so far. You pass this to the model on every turn so it can maintain context. The model has no memory between API calls — conversation history is yours to manage. In practice, this means storing previous messages (in memory, a database, or a file) and including them in each new request so the model knows what was already said.
+
+To see how a multi-turn conversation flows, here's a simple example:
+
+> **User:** What's your return policy?
+>
+> **Assistant:** We accept returns within 30 days of purchase for any unused item in its original packaging. To start a return, visit the Orders section of your account.
+>
+> **User:** What if I don't have the original packaging?
+>
+> **Assistant:** If you no longer have the original packaging, please reach out to our support team directly — they can review your situation and let you know what options are available.
+
+The second response only makes sense because the model has access to the first exchange. That history is what you're responsible for storing and passing back on each turn.
 
 **The user message** — what the user just said.
 
@@ -34,7 +46,7 @@ Most of the work is in what you put in the system prompt, what you add to the co
 
 ## When a chatbot is the right answer
 
-Chatbots suit conversational interactions with a grounded knowledge base. Avoid them when search, a form, or guaranteed accuracy is what the user actually needs.
+Chatbots suit conversational interactions with a grounded knowledge base. Avoid them when search, a form, or guaranteed accuracy is what the user actually needs. If the user needs guaranteed accuracy (like a calculator) or a structured form (like a checkout flow), a deterministic solution is better than a chatbot.
 
 ---
 

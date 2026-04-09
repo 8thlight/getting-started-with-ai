@@ -16,15 +16,27 @@ When a model has tools available, it can decide to call them as part of generati
 4. Your code executes the tool call and returns the result
 5. The model uses the result to continue
 
+Here's a concrete example using a weather tool:
+
+1. **User asks:** "Do I need an umbrella in Chicago today?"
+2. **Model decides** it needs current weather data and calls `get_weather(city="Chicago")`
+3. **Your code** calls the weather API and gets back `{"condition": "rain", "temp": 58}`
+4. **Result goes back** to the model along with the original question
+5. **Model responds:** "Yes, bring an umbrella — it's raining in Chicago and 58°F."
+
 The model decides when tools are needed and what arguments to pass. Your code executes them.
 
 Tools can be anything with a well-defined interface: database queries, API calls, file reads, calculations, web searches. The key constraint is that they need to be describable — the model needs a clear description of what a tool does and what parameters it takes to decide when and how to use it.
+
+Tool use works in any application you build with the API — it is not limited to Claude Desktop or any specific interface. You define tools in your code and include them in your API calls.
 
 ---
 
 ## MCP
 
 MCP is a protocol that standardizes how models connect to tools and data sources. Instead of writing a custom integration every time you want to connect a model to a new service, you use an MCP server — a small program that exposes a service's capabilities in a format any MCP-compatible model can use.
+
+Think of an MCP server as a translator: it speaks MCP on one side and talks to a specific service on the other. Instead of writing custom integration code for every AI model you use, you build the translator once and any MCP-compatible model can use it.
 
 **Reusability** — MCP servers built for one tool work with any MCP-compatible model or agent. You build once, use anywhere.
 

@@ -1,6 +1,6 @@
 # How to Prompt
 
-Prompting is a learnable skill. The same habits that make requests clear to colleagues work with Claude.
+Prompting is a learnable skill. Good prompts are clear, specific, and provide context — the same way you'd explain something clearly to another person. The same habits that make requests clear to someone else work with Claude.
 
 ---
 

@@ -26,7 +26,7 @@ Install and authenticate following the [official Claude Code setup guide](https:
 
 Claude Code starts every session with a fresh context window — no memory of previous sessions unless you build it. Two things carry knowledge across sessions:
 
-**CLAUDE.md files** — instructions you write that Claude reads at the start of every session. Good for coding conventions, architecture context, commands to know, and things to avoid.
+**CLAUDE.md files** — instructions you write that Claude reads at the start of every session. As you use Claude more, you'll notice you repeat the same preferences and context every time. CLAUDE.md makes those permanent so you don't have to. Good for coding conventions, architecture context, commands to know, and things to avoid.
 
 **Auto memory** — notes Claude writes itself based on what it learns during sessions: build commands, debugging patterns, code style preferences. Lives at `~/.claude/projects/<project>/memory/` and builds up automatically over time.
 
