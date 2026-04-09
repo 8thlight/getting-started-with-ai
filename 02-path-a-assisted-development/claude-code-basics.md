@@ -33,7 +33,7 @@ claude -p "what does the UserService class do?"
 
 ## Giving it a task
 
-The same principles from [how-to-prompt.md](../01-foundations/how-to-prompt.md) apply here — context, specificity, iteration. A few things that matter more in Claude Code than in chat:
+The same principles from [How to Prompt](../01-foundations/how-to-prompt.md) apply here — context, specificity, iteration. A few things that matter more in Claude Code than in chat:
 
 **Scope your tasks.** Claude Code works best with tasks that have a clear finish line. "Improve the codebase" is too open-ended. "Add input validation to the registration endpoint and write tests for it" is something it can complete and hand back to you.
 
@@ -41,7 +41,7 @@ The same principles from [how-to-prompt.md](../01-foundations/how-to-prompt.md) 
 
 That said, constraints given in a prompt aren't guaranteed to hold — especially as a session gets long and earlier instructions drift out of focus. For anything that really matters, don't rely on telling it once. Put hard constraints in your `CLAUDE.md` so they're loaded every session. For behaviors you need enforced at the tool level — blocking certain commands, restricting file access — use hooks or permission settings rather than trusting the model to remember. If you notice Claude Code doing something you told it not to, check what changed and add the constraint somewhere more durable.
 
-> **Level up:** `CLAUDE.md` is one piece of a larger picture. See [context-engineering.md](../approaches/context-engineering.md) for how to think about everything an agent sees — rules files, skills, memory, hooks — as a system.
+> **Level up:** `CLAUDE.md` is one piece of a larger picture. See [Context Engineering](../approaches/context-engineering.md) for how to think about everything an agent sees — rules files, skills, memory, hooks — as a system.
 
 **Review before it runs commands.** By default, Claude Code will ask for permission before running shell commands or making file changes. Pay attention to these prompts — don't approve everything automatically.
 
@@ -115,4 +115,4 @@ Then run `/init` to generate a `CLAUDE.md` based on what it learned. Review that
 
 ## What's next
 
-Once you're comfortable with a basic session, the next step is understanding how Claude Code fits into a test-driven workflow. Head to [best-practices.md](./best-practices.md#tdd).
+Once you're comfortable with a basic session, the next step is understanding how Claude Code fits into a test-driven workflow. Head to [Best Practices](./best-practices.md#tdd).

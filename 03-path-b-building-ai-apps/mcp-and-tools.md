@@ -89,4 +89,4 @@ It adds complexity — tool definitions, execution, error handling, and results.
 
 ## What's next
 
-Once tools are in place, the next step is thinking about how to orchestrate multiple tools and agents working together. Head to [agentic-systems.md](./agentic-systems.md).
+Once tools are in place, the next step is thinking about how to orchestrate multiple tools and agents working together. Head to [Agentic Systems](./agentic-systems.md).

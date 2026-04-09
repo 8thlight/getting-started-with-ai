@@ -38,4 +38,4 @@ Throughout the guide, **Level up** sections point to advanced topics.
 
 ---
 
-*Something missing or out of date? See [CONTRIBUTING.md](./CONTRIBUTING.md).*
+*Something missing or out of date? See [Contributing](./CONTRIBUTING.md).*

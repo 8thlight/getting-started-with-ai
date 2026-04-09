@@ -56,4 +56,4 @@ For a practical implementation you can install directly into Claude Code, see th
 
 ## What's next
 
-Head to [skills-and-workflows.md](../02-path-a-assisted-development/skills-and-workflows.md) to see how installable skills can bring a lot of this infrastructure together out of the box.
+Head to [Skills and Workflows](../02-path-a-assisted-development/skills-and-workflows.md) to see how installable skills can bring a lot of this infrastructure together out of the box.

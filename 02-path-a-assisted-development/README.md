@@ -23,10 +23,10 @@ Agentic workflows surface the quality of your existing infrastructure. Good test
 
 ## Before you start
 
-You'll want Claude Code installed and authenticated. If you haven't done that yet, go to [claude-setup.md](../01-foundations/claude-setup.md) first.
+You'll want Claude Code installed and authenticated. If you haven't done that yet, go to [Claude Setup](../01-foundations/claude-setup.md) first.
 
-If you haven't read [how-to-prompt.md](../01-foundations/how-to-prompt.md) yet, do that first too — the habits there apply here in a different interface.
+If you haven't read [How to Prompt](../01-foundations/how-to-prompt.md) yet, do that first too — the habits there apply here in a different interface.
 
 ---
 
-*Start with [claude-code-basics.md](./claude-code-basics.md).*
+*Start with [Claude Code Basics](./claude-code-basics.md).*

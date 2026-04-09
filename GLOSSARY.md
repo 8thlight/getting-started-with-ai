@@ -14,7 +14,7 @@ The type of AI model that powers tools like Claude, ChatGPT, and Gemini. An LLM 
 ### Prompt
 The input you give to an AI model — your question, instruction, or starting text. The wording matters more than most people expect. "Write tests for this function" and "Write unit tests for this function using the existing test style in this file, covering edge cases" will get you very different results.
 
-*See [how-to-prompt.md](./01-foundations/how-to-prompt.md) and the [8th Light Awesome AI Prompts](https://github.com/8thlight/awesome-ai-prompts) for practical examples.*
+*See [How to Prompt](./01-foundations/how-to-prompt.md) and the [8th Light Awesome AI Prompts](https://github.com/8thlight/awesome-ai-prompts) for practical examples.*
 
 ### Context Window
 The amount of text a model can "see" at once — your conversation history, any files you've shared, system instructions, everything. Think of it like working memory. Once you exceed it, the model starts losing track of earlier parts of the conversation.
@@ -53,7 +53,7 @@ Anthropic's AI assistant and the primary AI tool at 8th Light. Available as a ch
 ### Claude Code
 A command-line tool that puts Claude directly into your development workflow. Rather than switching between your editor and a chat window, Claude Code lets you work with an AI agent that can read your files, run commands, write and edit code, and iterate — all from the terminal. It understands your project structure and can take on multi-step tasks.
 
-*See [claude-code-basics.md](./02-path-a-assisted-development/claude-code-basics.md) to get started. The [Claude Code in Action](https://anthropic.skilljar.com) course on Anthropic Academy is a solid introduction.*
+*See [Claude Code Basics](./02-path-a-assisted-development/claude-code-basics.md) to get started. The [Claude Code in Action](https://anthropic.skilljar.com) course on Anthropic Academy is a solid introduction.*
 
 ### Claude Desktop
 The desktop application for Claude. It supports MCP (see below), which means you can connect it to local tools and services — your filesystem, GitHub, databases — without writing code. This makes it accessible for working with real data without needing to build anything.
@@ -63,7 +63,7 @@ The desktop application for Claude. It supports MCP (see below), which means you
 ### MCP (Model Context Protocol)
 An open protocol that lets AI models connect to external tools and data sources. Instead of copying and pasting information into a chat window, MCP lets the model reach out and get it directly — from your filesystem, a database, an API, or a service like GitHub or Slack. Think of it as a standardized way to give AI models hands.
 
-*A model that can read a database, query an API, and write back results is a very different tool than one that just answers questions. See [mcp-and-tools.md](./03-path-b-building-ai-apps/mcp-and-tools.md) for more.*
+*A model that can read a database, query an API, and write back results is a very different tool than one that just answers questions. See [MCP and Tools](./03-path-b-building-ai-apps/mcp-and-tools.md) for more.*
 
 ---
 
@@ -81,7 +81,7 @@ A pattern for giving a model access to a large body of knowledge without fine-tu
 
 *Example: A support chatbot that can answer questions about your product docs. The docs are stored in a database; when a user asks a question, the relevant sections are retrieved and included in the prompt before the model responds.*
 
-*See [rag-and-vectors.md](./03-path-b-building-ai-apps/rag-and-vectors.md) for how it works in practice.*
+*See [RAG and Vectors](./03-path-b-building-ai-apps/rag-and-vectors.md) for how it works in practice.*
 
 ### Embedding
 A way of representing text (or other data) as a list of numbers — a vector — that captures its meaning. Two pieces of text that mean similar things will have similar vectors, even if they use different words. Embeddings are what make it possible to search by meaning rather than keyword.
@@ -106,12 +106,12 @@ A structured workflow for tackling complex tasks with Claude Code. Instead of ju
 ### Harness Engineering
 An approach to AI-assisted development where you build testing and validation infrastructure — a "harness" — before letting agents work on your codebase. The idea is that agents are only as reliable as the feedback loops you give them. Good tests, linters, and CI checks let an agent verify its own work, which gives it a way to catch its own mistakes.
 
-*See [harness-engineering.md](./approaches/harness-engineering.md) and the resources section for further reading.*
+*See [Harness Engineering](./approaches/harness-engineering.md) and the resources section for further reading.*
 
 ### Prompt Engineering
 The practice of writing and structuring prompts to get better results from AI models. This includes things like providing context, specifying format, giving examples, breaking complex tasks into steps, and knowing when to use a system prompt vs. a user message. It's less about magic tricks and more about clear communication.
 
-*See [how-to-prompt.md](./01-foundations/how-to-prompt.md) and the [Anthropic Prompt Engineering Guide](https://platform.claude.com/docs/en/docs/build-with-claude/prompt-engineering/overview).*
+*See [How to Prompt](./01-foundations/how-to-prompt.md) and the [Anthropic Prompt Engineering Guide](https://platform.claude.com/docs/en/docs/build-with-claude/prompt-engineering/overview).*
 
 ### Spec-Driven Development (SDD)
 The practice of writing a specification before writing code with AI — making the spec, not the code, the primary artifact the agent implements against. At minimum this means writing a clear description of what you're building before implementation starts. Some approaches go further, keeping the spec as a living document that evolves alongside the code.
@@ -159,7 +159,7 @@ A framework for building applications with LLMs. It provides abstractions for co
 ### LangGraph
 A library built on LangChain specifically for building multi-agent workflows as graphs. Each node in the graph is a step or agent; edges define how control flows between them. LangGraph is useful when you need fine-grained control over complex agentic systems — multiple agents handing off to each other, conditional logic, loops.
 
-*When it matters: If you're building something where one agent hands off to another, or where the workflow branches based on results, LangGraph gives you a structured way to model that. See [agentic-systems.md](./03-path-b-building-ai-apps/agentic-systems.md).*
+*When it matters: If you're building something where one agent hands off to another, or where the workflow branches based on results, LangGraph gives you a structured way to model that. See [Agentic Systems](./03-path-b-building-ai-apps/agentic-systems.md).*
 
 ---
 
