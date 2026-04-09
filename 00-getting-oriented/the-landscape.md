@@ -65,7 +65,7 @@ An agent is a model that takes a sequence of actions to accomplish a goal rather
 
 Agents introduce a concern that chat doesn't have: **they can take actions with real consequences.** A bad prompt in a chat window gives you a bad response. A bad prompt to an agent with write access to your repo might delete something. Set them up with that in mind — the more an agent can do, the more it matters to scope what it's allowed to do.
 
-This is why things like CLAUDE.md files, hooks, and harness engineering exist. They're the infrastructure that makes agentic workflows reliable rather than risky.
+This is why things like `CLAUDE.md` files, hooks, and harness engineering exist. They're the infrastructure that makes agentic workflows reliable rather than risky.
 
 ---
 

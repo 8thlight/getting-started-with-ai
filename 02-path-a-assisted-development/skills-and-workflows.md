@@ -1,6 +1,6 @@
 # Skills and Workflows
 
-Skills are reusable, installable capabilities for Claude Code — like plugins for your agent. Instead of writing the same instructions every session or keeping everything in a long CLAUDE.md, you install a skill once and Claude Code uses it when relevant. Some skills trigger automatically based on context. Others you invoke explicitly with a slash command.
+Skills are reusable, installable capabilities for Claude Code — like plugins for your agent. Instead of writing the same instructions every session or keeping everything in a long `CLAUDE.md`, you install a skill once and Claude Code uses it when relevant. Some skills trigger automatically based on context. Others you invoke explicitly with a slash command.
 
 ---
 

@@ -52,7 +52,7 @@ Claude Desktop has built-in MCP support, which makes it a useful tool even for p
 
 This is meaningfully different from copy-pasting content into a chat window. The model can navigate, read, and write to connected systems without you acting as the intermediary.
 
-Setup involves pointing Claude Desktop at one or more MCP servers in its configuration. Most servers have straightforward setup instructions. The [Anthropic MCP documentation](https://docs.anthropic.com/en/docs/mcp) covers the details.
+Setup involves pointing Claude Desktop at one or more MCP servers in its configuration. Most servers have straightforward setup instructions. The [Anthropic MCP documentation](https://platform.claude.com/docs/en/docs/mcp) covers the details.
 
 ---
 
@@ -83,7 +83,7 @@ It adds complexity — tool definitions, execution, error handling, and results.
 
 ## Further reading
 
-- [Anthropic tool use documentation](https://docs.anthropic.com/en/docs/build-with-claude/tool-use)
+- [Anthropic tool use documentation](https://platform.claude.com/docs/en/docs/build-with-claude/tool-use)
 - [MCP documentation](https://modelcontextprotocol.io)
 - [MCP server registry](https://github.com/modelcontextprotocol/servers) — pre-built servers for common services
 

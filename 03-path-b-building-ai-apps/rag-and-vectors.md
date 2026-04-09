@@ -90,7 +90,7 @@ Retrieval quality is often where RAG systems underperform. A few patterns that h
 
 ## Further reading
 
-- [Anthropic embeddings guide](https://docs.anthropic.com/en/docs/build-with-claude/embeddings)
+- [Anthropic embeddings guide](https://platform.claude.com/docs/en/docs/build-with-claude/embeddings)
 - [Voyage AI documentation](https://docs.voyageai.com) — Anthropic's recommended embedding solution
 - O'Reilly: *Building AI Agents with LLMs, RAG, and Knowledge Graphs* — available via 8th Light's O'Reilly subscription
 

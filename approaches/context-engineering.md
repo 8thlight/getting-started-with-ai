@@ -10,7 +10,7 @@ It's meaningfully different from prompt engineering. Prompt engineering is about
 
 For a coding agent like Claude Code, context includes:
 
-- **Instructions and guidance** — CLAUDE.md files, rules files, skills. What conventions to follow, what to avoid, how to approach specific tasks.
+- **Instructions and guidance** — `CLAUDE.md` files, rules files, skills. What conventions to follow, what to avoid, how to approach specific tasks.
 - **Context interfaces** — tools, MCP servers, skills. Descriptions of how the agent can get more information when it needs it.
 - **Conversation history** — what's been said in the current session.
 - **Files in the workspace** — the codebase itself, which Claude Code reads directly.
@@ -31,7 +31,7 @@ The goal is balance: enough context for the agent to do the task well, not so mu
 
 Claude Code has several mechanisms that map directly to context engineering:
 
-**CLAUDE.md** — always loaded at session start. For standing instructions that apply to everything.
+**`CLAUDE.md`** — always loaded at session start. For standing instructions that apply to everything.
 
 **Rules files** (`.claude/rules/`) — loaded based on file path patterns. A rule scoped to `**/*.ts` only loads when Claude Code is working on TypeScript files. Keeps the always-loaded context lean.
 

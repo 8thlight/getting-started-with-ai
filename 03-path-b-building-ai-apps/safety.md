@@ -96,5 +96,5 @@ Pin model versions where possible. Test your application against new model versi
 ## Further reading
 
 - [Anthropic usage policies](https://www.anthropic.com/legal/aup)
-- [Anthropic responsible development](https://www.anthropic.com/responsible-development)
+
 - [OWASP Top 10 for LLM Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/) — a useful threat model for AI applications

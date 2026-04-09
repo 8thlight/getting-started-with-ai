@@ -106,5 +106,5 @@ If you notice you're copying the same instructions into every conversation, that
 
 ---
 
-*For a library of prompts you can use or adapt, see the [prompts folder](./prompts/).*
+*For a library of prompts you can use or adapt, see the [prompts folder](./prompts/README.md).*
 *For Anthropic's full prompt engineering guide, see the [resources section](../05-resources/docs-and-references.md).*

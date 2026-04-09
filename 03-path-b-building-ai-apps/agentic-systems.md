@@ -89,7 +89,7 @@ Logging every tool call, every model response, and every handoff between agents 
 
 ## Further reading
 
-- [Anthropic multi-agent documentation](https://docs.anthropic.com/en/docs/build-with-claude/tool-use/multi-agent-orchestration)
+- [Anthropic multi-agent documentation](https://platform.claude.com/docs/en/docs/build-with-claude/tool-use/multi-agent-orchestration)
 - [LangGraph documentation](https://langchain-ai.github.io/langgraph/)
 - [LangChain Academy](https://academy.langchain.com) — free courses on agents and LangGraph
 - O'Reilly: *Building Applications with AI Agents* and *AI Agents: The Definitive Guide* — available via 8th Light's O'Reilly subscription

@@ -65,8 +65,8 @@ Read [safety.md](./safety.md) before you deploy.
 
 ## Further reading
 
-- [Anthropic API documentation](https://docs.anthropic.com) — messages API, system prompts, conversation structure
-- [Anthropic prompt engineering guide](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview)
+- [Anthropic API documentation](https://platform.claude.com/docs) — messages API, system prompts, conversation structure
+- [Anthropic prompt engineering guide](https://platform.claude.com/docs/en/docs/build-with-claude/prompt-engineering/overview)
 
 ## What's next
 

@@ -18,7 +18,7 @@ With a spec, the agent has something to verify its work against. It can also sur
 
 ## What a spec is
 
-A spec is a structured, behavior-oriented document written in natural language that describes what a piece of software should do. It's different from the general context documents you put in a CLAUDE.md or memory bank — those apply across all sessions in a project. A spec is specific to a feature or task.
+A spec is a structured, behavior-oriented document written in natural language that describes what a piece of software should do. It's different from the general context documents you put in a `CLAUDE.md` or memory bank — those apply across all sessions in a project. A spec is specific to a feature or task.
 
 Practically, a spec might include:
 - What the feature does at a high level

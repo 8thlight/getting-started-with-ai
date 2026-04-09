@@ -41,7 +41,7 @@ The same principles from [how-to-prompt.md](../01-foundations/how-to-prompt.md) 
 
 That said, constraints given in a prompt aren't guaranteed to hold — especially as a session gets long and earlier instructions drift out of focus. For anything that really matters, don't rely on telling it once. Put hard constraints in your `CLAUDE.md` so they're loaded every session. For behaviors you need enforced at the tool level — blocking certain commands, restricting file access — use hooks or permission settings rather than trusting the model to remember. If you notice Claude Code doing something you told it not to, check what changed and add the constraint somewhere more durable.
 
-> **Level up:** CLAUDE.md is one piece of a larger picture. See [context-engineering.md](../approaches/context-engineering.md) for how to think about everything an agent sees — rules files, skills, memory, hooks — as a system.
+> **Level up:** `CLAUDE.md` is one piece of a larger picture. See [context-engineering.md](../approaches/context-engineering.md) for how to think about everything an agent sees — rules files, skills, memory, hooks — as a system.
 
 **Review before it runs commands.** By default, Claude Code will ask for permission before running shell commands or making file changes. Pay attention to these prompts — don't approve everything automatically.
 
@@ -72,7 +72,7 @@ That change will break the existing behavior for unauthenticated users — rever
 | `/help` | List all available commands |
 | `/config` | Open settings — output style, model, permissions |
 | `/memory` | View and edit memory files |
-| `/init` | Generate a CLAUDE.md for this project |
+| `/init` | Generate a `CLAUDE.md` for this project |
 | `/clear` | Clear conversation history and start fresh |
 | `/compact` | Summarize the conversation to free up context space |
 | `/review` | Ask Claude Code to review its own last output |
