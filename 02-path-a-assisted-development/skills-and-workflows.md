@@ -1,6 +1,6 @@
 # Skills and Workflows
 
-Skills are reusable, installable capabilities for Claude Code — like plugins for your agent. Instead of writing the same instructions every session or keeping everything in a long CLAUDE.md, you install a skill once and Claude Code uses it when relevant. Some skills trigger automatically based on context. Others you invoke explicitly with a slash command.
+Skills are reusable, installable capabilities for Claude Code — like plugins for your agent. Instead of writing the same instructions every session or keeping everything in a long `CLAUDE.md`, you install a skill once and Claude Code uses it when relevant. Some skills trigger automatically based on context. Others you invoke explicitly with a slash command.
 
 ---
 
@@ -30,7 +30,7 @@ A few places to look:
 
 Here are some solid options — check each repo for current install instructions.
 
-**[Superpowers](https://github.com/obra/superpowers)** — a full development workflow built on composable skills. Covers spec, planning, TDD, subagent-driven implementation, code review, and git worktree management. Skills trigger automatically when relevant.
+**[Superpowers](https://github.com/obra/superpowers)** — a full development workflow built on composable skills (useful if you want Claude Code to guide you through a structured process for writing and testing features). Covers spec, planning, TDD, subagent-driven implementation, code review, and git worktree management. Skills trigger automatically when relevant.
 
 **[dev-skills](https://github.com/teambrilliant/dev-skills)** — core dev lifecycle skills covering the full cycle from decomposing work through QA. Methodology-agnostic and good for teams that want individual pieces without a full workflow system.
 

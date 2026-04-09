@@ -111,7 +111,7 @@ An approach to AI-assisted development where you build testing and validation in
 ### Prompt Engineering
 The practice of writing and structuring prompts to get better results from AI models. This includes things like providing context, specifying format, giving examples, breaking complex tasks into steps, and knowing when to use a system prompt vs. a user message. It's less about magic tricks and more about clear communication.
 
-*See [how-to-prompt.md](./01-foundations/how-to-prompt.md) and the [Anthropic Prompt Engineering Guide](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview).*
+*See [how-to-prompt.md](./01-foundations/how-to-prompt.md) and the [Anthropic Prompt Engineering Guide](https://platform.claude.com/docs/en/docs/build-with-claude/prompt-engineering/overview).*
 
 ### Spec-Driven Development (SDD)
 The practice of writing a specification before writing code with AI — making the spec, not the code, the primary artifact the agent implements against. At minimum this means writing a clear description of what you're building before implementation starts. Some approaches go further, keeping the spec as a living document that evolves alongside the code.

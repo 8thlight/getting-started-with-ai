@@ -2,13 +2,13 @@
 
 ## Anthropic
 
-- [Anthropic docs](https://docs.anthropic.com) — the main reference for the Claude API, models, and features
+- [Anthropic docs](https://platform.claude.com/docs) — the main reference for the Claude API, models, and features
 - [Claude Code docs](https://code.claude.com/docs) — Claude Code reference: setup, configuration, hooks, skills, memory, MCP
-- [Prompt engineering guide](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview) — Anthropic's guide to writing effective prompts
-- [Models overview](https://docs.anthropic.com/en/docs/about-claude/models) — current model names and recommended versions
-- [Tool use](https://docs.anthropic.com/en/docs/build-with-claude/tool-use) — how to define and use tools with the API
-- [Embeddings](https://docs.anthropic.com/en/docs/build-with-claude/embeddings) — Anthropic's embedding recommendations
-- [MCP documentation](https://docs.anthropic.com/en/docs/mcp) — Model Context Protocol overview and setup
+- [Prompt engineering guide](https://platform.claude.com/docs/en/docs/build-with-claude/prompt-engineering/overview) — Anthropic's guide to writing effective prompts
+- [Models overview](https://platform.claude.com/docs/en/docs/about-claude/models) — current model names and recommended versions
+- [Tool use](https://platform.claude.com/docs/en/docs/build-with-claude/tool-use) — how to define and use tools with the API
+- [Embeddings](https://platform.claude.com/docs/en/docs/build-with-claude/embeddings) — Anthropic's embedding recommendations
+- [MCP documentation](https://platform.claude.com/docs/en/docs/mcp) — Model Context Protocol overview and setup
 
 ---
 

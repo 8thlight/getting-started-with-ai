@@ -13,7 +13,7 @@ Covers guides vs. sensors, computational vs. inferential controls, harness templ
 OpenAI's implementation: layered architecture enforced by custom linters and structural tests, recurring sweeps that scan for drift, and their conclusion that the hardest challenges are now about designing environments and feedback loops.
 
 **[Context Engineering for Coding Agents](https://martinfowler.com/articles/exploring-gen-ai/context-engineering-coding-agents.html)** — Birgitta Böckeler, Thoughtworks (2026)
-A primer on the features Claude Code and other tools provide for shaping agent context — CLAUDE.md, rules, skills, subagents, hooks — and how to think about them strategically.
+A primer on the features Claude Code and other tools provide for shaping agent context — `CLAUDE.md`, rules, skills, subagents, hooks — and how to think about them strategically.
 
 **[Folding Context](https://newsletter.squishy.computer/p/folding-context)**
 On managing context windows in long agentic sessions.

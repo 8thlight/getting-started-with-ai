@@ -54,7 +54,7 @@ Your application
 ```
 
 - **The concepts here aren't Claude-specific.** This guide is Claude-first because it's 8th Light's primary tool, but the same ideas apply across models. Open source models like Llama and Mistral sit at the same layer and are worth knowing about, especially when data residency matters.
-- **MCP is what makes Claude Desktop more than a chat interface.** Without it, Claude Desktop is a capable chat client — file uploads, Projects, and all the standard Claude features. With it, Claude can reach into your actual environment: filesystem, GitHub, databases, Slack.
+- **MCP (Model Context Protocol) is what makes Claude Desktop more than a chat interface.** Without it, Claude Desktop is a capable chat client — file uploads, Projects, and all the standard Claude features. With it, Claude can reach into your actual environment: filesystem, GitHub, databases, Slack. Instead of copying and pasting information in, the model can go get it directly.
 - **You don't need LangChain to build with AI.** Many useful applications are just direct API calls with good prompts. LangChain and LangGraph are useful when your workflows get complex enough to need orchestration.
 
 ---
@@ -65,7 +65,7 @@ An agent is a model that takes a sequence of actions to accomplish a goal rather
 
 Agents introduce a concern that chat doesn't have: **they can take actions with real consequences.** A bad prompt in a chat window gives you a bad response. A bad prompt to an agent with write access to your repo might delete something. Set them up with that in mind — the more an agent can do, the more it matters to scope what it's allowed to do.
 
-This is why things like CLAUDE.md files, hooks, and harness engineering exist. They're the infrastructure that makes agentic workflows reliable rather than risky.
+This is why things like `CLAUDE.md` files, hooks, and harness engineering exist. They're the infrastructure that makes agentic workflows reliable rather than risky.
 
 ---
 

@@ -32,7 +32,7 @@ Patterns and observations from people using Claude Code.
 
 **Keep commits small and frequent.** The easier it is to revert, the more room you have to let Claude Code take bigger swings.
 
-**Don't paste sensitive data.** API keys, credentials, PII, confidential business information — none of it should go into a Claude Code session. Also worth adding an explicit rule to your CLAUDE.md to prevent Claude Code from accidentally printing or echoing sensitive values during a session:
+**Don't paste sensitive data.** API keys, credentials, PII, confidential business information — none of it should go into a Claude Code session. Also worth adding an explicit rule to your `CLAUDE.md` to prevent Claude Code from accidentally printing or echoing sensitive values during a session:
 
 ```markdown
 ## Security

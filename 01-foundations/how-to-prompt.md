@@ -1,6 +1,6 @@
 # How to Prompt
 
-Prompting is a learnable skill. The same habits that make requests clear to colleagues work with Claude.
+Prompting is a learnable skill. Good prompts are clear, specific, and provide context — the same way you'd explain something clearly to another person. The same habits that make requests clear to someone else work with Claude.
 
 ---
 
@@ -106,5 +106,5 @@ If you notice you're copying the same instructions into every conversation, that
 
 ---
 
-*For a library of prompts you can use or adapt, see the [prompts folder](./prompts/).*
+*For a library of prompts you can use or adapt, see the [prompts folder](./prompts/README.md).*
 *For Anthropic's full prompt engineering guide, see the [resources section](../05-resources/docs-and-references.md).*
