@@ -81,4 +81,4 @@ Some skill collections (Superpowers, dev-skills) are workflow systems — they e
 
 ## What's next
 
-Head to [best-practices.md](./best-practices.md) for the patterns and lessons that don't fit neatly into any single doc.
+Head to [Best Practices](./best-practices.md) for the patterns and lessons that don't fit neatly into any single doc.

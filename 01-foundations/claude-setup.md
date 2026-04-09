@@ -10,7 +10,7 @@ Go to [claude.ai](https://claude.ai) and sign in with your 8th Light Google acco
 
 If you want Claude outside the browser — in your dock, with MCP support for connecting to local tools — download the desktop app at [claude.com/download](https://claude.com/download).
 
-Sign in with the same credentials. The chat experience is identical to the browser. The meaningful difference is MCP support, which lets you connect Claude to your filesystem, GitHub, databases, and other local tools without writing code. See [mcp-and-tools.md](../03-path-b-building-ai-apps/mcp-and-tools.md) for how to set that up.
+Sign in with the same credentials. The chat experience is identical to the browser. The meaningful difference is MCP support, which lets you connect Claude to your filesystem, GitHub, databases, and other local tools without writing code. See [MCP and Tools](../03-path-b-building-ai-apps/mcp-and-tools.md) for how to set that up.
 
 ---
 
@@ -51,7 +51,7 @@ Keep it under 200 lines. Longer files dilute adherence. Break detailed rules int
 
 ## MCP for Claude Code
 
-Claude Code supports MCP servers too, not just Claude Desktop. See [mcp-and-tools.md](../03-path-b-building-ai-apps/mcp-and-tools.md) for available servers and setup.
+Claude Code supports MCP servers too, not just Claude Desktop. See [MCP and Tools](../03-path-b-building-ai-apps/mcp-and-tools.md) for available servers and setup.
 
 ---
 
@@ -67,4 +67,4 @@ See the [Hooks entry in the glossary](../GLOSSARY.md#hooks-claude-code) for more
 
 ## What's next
 
-Next: [how-to-prompt.md](./how-to-prompt.md) for prompting patterns, or [Path A](../02-path-a-assisted-development/README.md) to start using Claude Code on a real project.
+Next: [How to Prompt](./how-to-prompt.md) for prompting patterns, or [Path A](../02-path-a-assisted-development/README.md) to start using Claude Code on a real project.

@@ -6,7 +6,7 @@ Email software@8thlight.com to get access to Claude if you don't have it yet.
 
 ## Try these
 
-Use the browser at [claude.ai](https://claude.ai), the desktop app at [claude.com/download](https://claude.com/download), or skip to the Claude Code setup in [claude-code-basics.md](../02-path-a-assisted-development/claude-code-basics.md).
+Use the browser at [claude.ai](https://claude.ai), the desktop app at [claude.com/download](https://claude.com/download), or skip to the Claude Code setup in [Claude Code Basics](../02-path-a-assisted-development/claude-code-basics.md).
 
 **Before pasting any code:** make sure it isn't proprietary or client-owned. Use a personal project or public repo.
 
@@ -30,7 +30,7 @@ Paste in a function without great test coverage and ask:
 
 ## Get Claude Code set up
 
-Claude Code works directly in your terminal — no copying code in and out of a chat window. Setup is in [claude-code-basics.md](../02-path-a-assisted-development/claude-code-basics.md).
+Claude Code works directly in your terminal — no copying code in and out of a chat window. Setup is in [Claude Code Basics](../02-path-a-assisted-development/claude-code-basics.md).
 
 For structured learning, see the [courses page](../05-resources/courses.md) — Anthropic Academy has several relevant ones covered there.
 
@@ -38,4 +38,4 @@ For structured learning, see the [courses page](../05-resources/courses.md) — 
 
 ## What's next
 
-[how-to-prompt.md](../01-foundations/how-to-prompt.md) covers the habits that make Claude useful day-to-day.
+[How to Prompt](../01-foundations/how-to-prompt.md) covers the habits that make Claude useful day-to-day.

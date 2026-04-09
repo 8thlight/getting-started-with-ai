@@ -18,7 +18,7 @@ Vague requests get vague responses. "Make this better" could mean a dozen things
 
 If you have a preference about format, length, or style, say so. Claude will generally follow reasonable instructions. If you find yourself repeating the same instructions across conversations, that's a sign it belongs in your `CLAUDE.md` file — see [CLAUDE.md in the glossary](../GLOSSARY.md#claudemd) for more.
 
-> **Level up:** Context engineering shapes the entire environment the agent sees, not just individual prompts. See [context-engineering.md](../approaches/context-engineering.md).
+> **Level up:** Context engineering shapes the entire environment the agent sees, not just individual prompts. See [Context Engineering](../approaches/context-engineering.md).
 
 **Iterate, don't restart**
 

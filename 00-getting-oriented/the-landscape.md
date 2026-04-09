@@ -79,4 +79,4 @@ Two broad things you might want to do with AI:
 
 ---
 
-*Ready to take a first concrete step? Head to [first-steps.md](./first-steps.md).*
+*Ready to take a first concrete step? Head to [First Steps](./first-steps.md).*

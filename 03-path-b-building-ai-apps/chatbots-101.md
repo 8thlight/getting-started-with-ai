@@ -59,7 +59,7 @@ Before putting a chatbot in front of users:
 - **What are you logging?** Conversation logs are how you find out what's going wrong in production.
 - **What data are you sending to the API?** User messages go to the model provider's systems. Make sure that's acceptable for your use case and your users.
 
-Read [safety.md](./safety.md) before you deploy.
+Read [Safety](./safety.md) before you deploy.
 
 ---
 
@@ -70,4 +70,4 @@ Read [safety.md](./safety.md) before you deploy.
 
 ## What's next
 
-If your chatbot needs to answer questions from a specific body of content, the next step is RAG. Head to [rag-and-vectors.md](./rag-and-vectors.md).
+If your chatbot needs to answer questions from a specific body of content, the next step is RAG. Head to [RAG and Vectors](./rag-and-vectors.md).

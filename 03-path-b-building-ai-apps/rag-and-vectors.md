@@ -96,4 +96,4 @@ Retrieval quality is often where RAG systems underperform. A few patterns that h
 
 ## What's next
 
-If you're building a chatbot on top of RAG, go back to [chatbots-101.md](./chatbots-101.md) with this as the retrieval layer. If you want to give your RAG system access to live data rather than pre-indexed documents, [mcp-and-tools.md](./mcp-and-tools.md) covers that pattern.
+If you're building a chatbot on top of RAG, go back to [Chatbots 101](./chatbots-101.md) with this as the retrieval layer. If you want to give your RAG system access to live data rather than pre-indexed documents, [MCP and Tools](./mcp-and-tools.md) covers that pattern.

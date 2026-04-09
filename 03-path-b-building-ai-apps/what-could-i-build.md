@@ -19,7 +19,7 @@ A map of common AI application patterns — what they are, what they involve tec
 - A retrieval step that runs at query time
 - A prompt that includes retrieved content and instructions for how to use it
 
-**Start here:** [chatbots-101.md](./chatbots-101.md), [rag-and-vectors.md](./rag-and-vectors.md)
+**Start here:** [Chatbots 101](./chatbots-101.md), [RAG and Vectors](./rag-and-vectors.md)
 
 ---
 
@@ -39,7 +39,7 @@ A map of common AI application patterns — what they are, what they involve tec
 
 **Review quality depends on prompt specificity.** Vague criteria produce vague feedback. Specific criteria ("flag any database query inside a loop," "require error handling on all async functions") produce actionable feedback.
 
-**Start here:** [mcp-and-tools.md](./mcp-and-tools.md), the code review prompt in [prompts/README.md](../01-foundations/prompts/README.md)
+**Start here:** [MCP and Tools](./mcp-and-tools.md), the code review prompt in [Prompts](../01-foundations/prompts/README.md)
 
 ---
 
@@ -59,7 +59,7 @@ A map of common AI application patterns — what they are, what they involve tec
 
 **Extraction tasks are more reliable than summarization.** The more structured the output format, the easier it is to validate.
 
-**Start here:** [rag-and-vectors.md](./rag-and-vectors.md) for multi-document cases
+**Start here:** [RAG and Vectors](./rag-and-vectors.md) for multi-document cases
 
 ---
 
@@ -79,7 +79,7 @@ A map of common AI application patterns — what they are, what they involve tec
 
 **Classification is reliable with a well-designed fallback.** Include "unsure" as a valid output class.
 
-**Start here:** [chatbots-101.md](./chatbots-101.md) for the API basics
+**Start here:** [Chatbots 101](./chatbots-101.md) for the API basics
 
 ---
 
@@ -99,7 +99,7 @@ A map of common AI application patterns — what they are, what they involve tec
 
 **Start with pure embedding similarity.** Add LLM ranking or explanation only if testing shows it improves results — it adds latency and cost.
 
-**Start here:** [rag-and-vectors.md](./rag-and-vectors.md)
+**Start here:** [RAG and Vectors](./rag-and-vectors.md)
 
 ---
 
@@ -118,9 +118,9 @@ A map of common AI application patterns — what they are, what they involve tec
 - Logging and observability — agentic systems fail in non-obvious ways
 - A way to stop and recover if something goes wrong
 
-**Agentic systems fail in non-obvious ways.** Build incrementally — start with a single-step tool call, get that right, then chain steps. Read [safety.md](./safety.md) before you deploy anything with real-world side effects.
+**Agentic systems fail in non-obvious ways.** Build incrementally — start with a single-step tool call, get that right, then chain steps. Read [Safety](./safety.md) before you deploy anything with real-world side effects.
 
-**Start here:** [agentic-systems.md](./agentic-systems.md), [mcp-and-tools.md](./mcp-and-tools.md)
+**Start here:** [Agentic Systems](./agentic-systems.md), [MCP and Tools](./mcp-and-tools.md)
 
 ---
 

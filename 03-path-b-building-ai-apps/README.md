@@ -31,4 +31,4 @@ If you haven't read through the [Glossary](../GLOSSARY.md) yet, do that first â€
 
 ---
 
-*Start with [what-could-i-build.md](./what-could-i-build.md) if you know you want to build something but aren't sure what. Start with [chatbots-101.md](./chatbots-101.md) if you already know what you're building.*
+*Start with [What Could I Build?](./what-could-i-build.md) if you know you want to build something but aren't sure what. Start with [Chatbots 101](./chatbots-101.md) if you already know what you're building.*

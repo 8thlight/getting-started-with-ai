@@ -85,7 +85,7 @@ Logging every tool call, every model response, and every handoff between agents 
 
 ---
 
-> **Level up:** Superpowers supports parallel subagent workflows with git worktree isolation — multiple agents working simultaneously without interfering with each other. See the `dispatching-parallel-agents` and `using-git-worktrees` skills once you're comfortable with single-agent workflows. Details in [skills-and-workflows.md](../02-path-a-assisted-development/skills-and-workflows.md).
+> **Level up:** Superpowers supports parallel subagent workflows with git worktree isolation — multiple agents working simultaneously without interfering with each other. See the `dispatching-parallel-agents` and `using-git-worktrees` skills once you're comfortable with single-agent workflows. Details in [Skills and Workflows](../02-path-a-assisted-development/skills-and-workflows.md).
 
 ## Further reading
 
@@ -96,4 +96,4 @@ Logging every tool call, every model response, and every handoff between agents 
 
 ## What's next
 
-Before you deploy any agentic system, read [safety.md](./safety.md).
+Before you deploy any agentic system, read [Safety](./safety.md).
