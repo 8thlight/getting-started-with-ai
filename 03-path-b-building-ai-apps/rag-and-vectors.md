@@ -88,8 +88,6 @@ Retrieval quality is often where RAG systems underperform. A few patterns that h
 
 ---
 
----
-
 ## A starter you can run
 
 A minimal end-to-end RAG pipeline over a hardcoded mini knowledge base. ~50 lines, one file. Setup is at the top.
