@@ -13,6 +13,7 @@ That might mean a chatbot that answers questions about your product docs, a pipe
 - **[RAG and vectors](./rag-and-vectors.md)** — retrieval-augmented generation, embeddings, and vector databases
 - **[MCP and tools](./mcp-and-tools.md)** — giving models access to external data and actions
 - **[Agentic systems](./agentic-systems.md)** — multi-agent patterns, orchestration, LangGraph
+- **[Testing and evals](./testing-and-evals.md)** — contract tests, LLM-as-judge evals, regression suites, with a runnable harness
 - **[Safety](./safety.md)** — prompt injection, data handling, output validation, and what to think about before you ship
 
 ---
