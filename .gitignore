@@ -13,6 +13,7 @@
 # Local planning/spec artifacts (superpowers brainstorming + plans)
 docs/superpowers/
 
-# Python venvs
+# Python venvs and build artifacts
 .venv/
 __pycache__/
+*.egg-info/

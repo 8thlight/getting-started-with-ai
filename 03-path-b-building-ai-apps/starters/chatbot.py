@@ -1,4 +1,4 @@
-# pip install -r requirements.txt
+# Setup: pip install . (from this dir) — see ./README.md
 # export ANTHROPIC_API_KEY=...
 # python chatbot.py
 # (swap model to claude-haiku-4-5 for cheaper iteration)

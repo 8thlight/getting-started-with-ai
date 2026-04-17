@@ -4,11 +4,13 @@ Five runnable Python files that mirror the inline starters in the Track B patter
 
 ## Setup
 
+Dependencies are declared in [`pyproject.toml`](./pyproject.toml). Install once:
+
 ```bash
 cd 03-path-b-building-ai-apps/starters
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
+pip install .
 export ANTHROPIC_API_KEY=...
 export OPENAI_API_KEY=...   # only needed for rag.py and evals.py
 ```
