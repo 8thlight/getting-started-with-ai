@@ -79,7 +79,7 @@ A map of common AI application patterns — what they are, what they involve tec
 
 **Classification is reliable with a well-designed fallback.** Include "unsure" as a valid output class.
 
-**Start here:** [Chatbots 101](./chatbots-101.md) for the API basics
+**Start here:** [API Basics](./api-basics.md) for the API fundamentals, [Chatbots 101](./chatbots-101.md) for the broader pattern
 
 ---
 

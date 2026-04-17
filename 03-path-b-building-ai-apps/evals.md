@@ -88,4 +88,4 @@ Run your full eval set against a new model version before migrating. Pin model v
 
 ## What's next
 
-Once you have a working eval set, [Safety](./safety.md) covers what to specifically test for in production — prompt injection, output validation, agentic risk, and what to monitor after you ship.
+Once you have a working eval set, [Production Concerns](./production.md) covers how to monitor the same signals in a live system. [Safety](./safety.md) covers the specific risks to test for in production AI applications.

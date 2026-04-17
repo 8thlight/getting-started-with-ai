@@ -53,23 +53,25 @@ Handle rate limit errors gracefully with exponential backoff: wait before retryi
 Apply the same pattern to server errors (5xx). A brief outage or overloaded server will often resolve on its own within seconds.
 
 ```
-def call_with_retry(request, max_attempts=4):
-    delay = 1  // seconds
+max_attempts = 4
+delay = 1  // seconds
 
-    for attempt in range(max_attempts):
-        response = call_api(request)
+attempt = 0
+while attempt < max_attempts
+    response = call_api(request)
 
-        if response.status == "ok":
-            return response
+    if response.status == "ok"
+        return response
 
-        if response.status in ["rate_limit", "server_error"]:
-            if attempt == max_attempts - 1:
-                raise Exception("max retries exceeded")
-            sleep(delay)
-            delay = delay * 2  // exponential backoff
-            continue
+    if response.status == "rate_limit" or response.status == "server_error"
+        if attempt == max_attempts - 1
+            raise Exception("max retries exceeded")
+        sleep(delay)
+        delay = delay * 2  // exponential backoff
+        attempt = attempt + 1
+        continue
 
-        raise Exception("unrecoverable error: " + response.status)
+    raise Exception("unrecoverable error: " + response.status)
 ```
 
 Set a cap on maximum delay — unbounded backoff can leave users waiting indefinitely. Four attempts with delays of 1s, 2s, 4s is a reasonable starting point for most applications.

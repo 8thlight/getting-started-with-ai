@@ -156,4 +156,4 @@ Ticket: {ticket_text}
 
 ## What's next
 
-Structured output underlies most of the practical applications in [What Could I Build?](./what-could-i-build.md) — ticket triage, document extraction, decision routing, anything where model output drives application logic rather than being displayed directly to a user.
+Once you can get reliable structured data back from a model, the next question is how to know when it's working. Head to [Evals](./evals.md) for how to test AI features and build a regression suite.

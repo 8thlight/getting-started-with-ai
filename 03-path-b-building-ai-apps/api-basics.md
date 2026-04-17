@@ -44,7 +44,7 @@ history.append({ role: "assistant", content: response.content[0].text })  // tex
 // Turn 2
 history.append({ role: "user", content: "What if I don't have the original packaging?" })
 response = call_api(system: system_prompt, messages: history)
-history.append({ role: "assistant", content: response.content[0].text })  // text block accessor
+history.append({ role: "assistant", content: response.content[0].text })
 ```
 
 Every turn: append the user message, call the API with the full history, append the response, repeat.

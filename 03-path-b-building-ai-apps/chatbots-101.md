@@ -84,6 +84,8 @@ Read [Safety](./safety.md) before you deploy.
 - [Anthropic API documentation](https://platform.claude.com/docs) — messages API, system prompts, conversation structure
 - [Anthropic prompt engineering guide](https://platform.claude.com/docs/en/docs/build-with-claude/prompt-engineering/overview)
 
+---
+
 ## What's next
 
 If your chatbot needs to answer questions from a specific body of content, the next step is RAG. Head to [RAG and Vectors](./rag-and-vectors.md).
