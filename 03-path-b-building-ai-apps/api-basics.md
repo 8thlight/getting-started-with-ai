@@ -14,7 +14,7 @@ request = {
   messages: [
     { role: "user", content: "What is the capital of France?" }
   ],
-  max_tokens: 1024
+  max_tokens: 1024  // covered in "What to set" below
 }
 ```
 
@@ -39,15 +39,15 @@ history = []
 // Turn 1
 history.append({ role: "user", content: "What's the return policy?" })
 response = call_api(system: system_prompt, messages: history)
-history.append({ role: "assistant", content: response.text })
+history.append({ role: "assistant", content: response.content[0].text })  // text block accessor
 
 // Turn 2
 history.append({ role: "user", content: "What if I don't have the original packaging?" })
 response = call_api(system: system_prompt, messages: history)
-history.append({ role: "assistant", content: response.text })
+history.append({ role: "assistant", content: response.content[0].text })  // text block accessor
 ```
 
-This is the complete pattern. Every turn: append the user message, call the API with the full history, append the response, repeat.
+Every turn: append the user message, call the API with the full history, append the response, repeat.
 
 History grows with every turn. Eventually it will approach the model's context window limit. Plan for this early — common strategies are truncating older messages, summarizing past turns, or using a sliding window. What you choose affects both cost and coherence.
 
@@ -101,7 +101,5 @@ Most API parameters have defaults and can be ignored at first. Two are worth und
 ---
 
 ## What's next
-
-If you haven't read it yet, [Chatbots 101](./chatbots-101.md) covers the conceptual layer that sits above these mechanics.
 
 When you're ready to get structured data out of the model reliably, head to [Structured Output](./structured-output.md).
