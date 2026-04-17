@@ -91,7 +91,7 @@ Logging every tool call, every model response, and every handoff between agents 
 
 ## A starter you can run
 
-A minimal agent that chains two tools to answer a question. ~40 lines, one file. Setup is at the top.
+A minimal agent that chains two tools to answer a question. ~40 lines, one file. Setup is at the top. Or run it directly: [`starters/agent.py`](./starters/agent.py).
 
 ```python
 # pip install langgraph langchain langchain-anthropic

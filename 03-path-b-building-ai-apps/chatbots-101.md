@@ -65,7 +65,7 @@ Read [Safety](./safety.md) before you deploy.
 
 ## A starter you can run
 
-A minimal multi-turn chatbot. ~25 lines, one file. Setup is at the top.
+A minimal multi-turn chatbot. ~25 lines, one file. Setup is at the top. Or run it directly: [`starters/chatbot.py`](./starters/chatbot.py).
 
 ```python
 # pip install langgraph langchain-anthropic

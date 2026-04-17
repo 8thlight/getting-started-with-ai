@@ -83,7 +83,7 @@ It adds complexity — tool definitions, execution, error handling, and results.
 
 ## A starter you can run
 
-A minimal tool-use loop with one toy tool. ~25 lines, one file. Setup is at the top.
+A minimal tool-use loop with one toy tool. ~25 lines, one file. Setup is at the top. Or run it directly: [`starters/tools.py`](./starters/tools.py).
 
 ```python
 # pip install langgraph langchain langchain-anthropic

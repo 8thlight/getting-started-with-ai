@@ -37,7 +37,7 @@ Useless things to eval:
 
 ## A starter you can run
 
-A minimal LLM-as-judge eval harness over the RAG pipeline from [RAG and Vectors](./rag-and-vectors.md). Three cases: two should answer in-context, one should refuse. The harness runs the system, asks Claude to grade each answer against an expected behavior, and reports pass/fail. Setup is at the top.
+A minimal LLM-as-judge eval harness over the RAG pipeline from [RAG and Vectors](./rag-and-vectors.md). Three cases: two should answer in-context, one should refuse. The harness runs the system, asks Claude to grade each answer against an expected behavior, and reports pass/fail. Setup is at the top. Or run it directly: [`starters/evals.py`](./starters/evals.py).
 
 ```python
 # pip install langchain langchain-anthropic langchain-openai numpy

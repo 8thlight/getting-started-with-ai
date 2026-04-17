@@ -12,3 +12,7 @@
 
 # Local planning/spec artifacts (superpowers brainstorming + plans)
 docs/superpowers/
+
+# Python venvs
+.venv/
+__pycache__/
