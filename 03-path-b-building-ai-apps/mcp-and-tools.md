@@ -81,6 +81,45 @@ It adds complexity — tool definitions, execution, error handling, and results.
 
 ---
 
+---
+
+## A starter you can run
+
+A minimal tool-use loop with one toy tool. ~25 lines, one file. Setup is at the top.
+
+```python
+# pip install langgraph langchain-anthropic
+# export ANTHROPIC_API_KEY=...
+# python tools_starter.py
+
+from langchain_anthropic import ChatAnthropic
+from langchain_core.tools import tool
+from langgraph.prebuilt import create_react_agent
+
+@tool
+def get_weather(city: str) -> str:
+    """Return current weather for a city. City name is case-insensitive."""
+    fake = {"portland": "62F and drizzling", "austin": "88F and sunny", "chicago": "41F and windy"}
+    return fake.get(city.lower(), f"No data for {city}.")
+
+agent = create_react_agent(
+    model=ChatAnthropic(model="claude-sonnet-4-6"),
+    tools=[get_weather],
+)
+
+result = agent.invoke({"messages": [("user", "Should I bring a jacket if I'm going to Chicago today?")]})
+for msg in result["messages"]:
+    role = msg.__class__.__name__
+    content = getattr(msg, "content", "") or getattr(msg, "tool_calls", "")
+    print(f"--- {role} ---\n{content}\n")
+```
+
+**What it shows:** The model decides on its own to call `get_weather`, the tool runs, the result is fed back, and the model writes a final answer. The full message trace is printed so you can see the loop.
+
+**What it doesn't:** A real MCP server, multiple tools, structured output validation, retries when the tool errors, or anything resembling production guardrails. `create_react_agent` hides the routing graph — see [LangGraph's tool-calling docs](https://langchain-ai.github.io/langgraph/) if you want to build it manually.
+
+**Try next:** Add a second tool (e.g. `get_forecast(city, days)`) and ask a question that requires both. Or break `get_weather` to raise an exception and see what the agent does.
+
 ## Further reading
 
 - [Anthropic tool use documentation](https://platform.claude.com/docs/en/docs/build-with-claude/tool-use)
