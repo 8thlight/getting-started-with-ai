@@ -30,6 +30,21 @@ The second response only makes sense because the model has access to the first e
 
 Most of the work is in what you put in the system prompt, what you add to the context around user messages, and how you handle the response before it reaches the user.
 
+Here's what that looks like in code:
+
+```
+messages = [
+  { role: "user", content: "What's your return policy?" },
+  { role: "assistant", content: "We accept returns within 30 days..." },
+  { role: "user", content: "What if I don't have the original packaging?" }
+]
+
+response = call_api(system: "You are a support assistant for Acme Co.", messages: messages)
+// response.content[0].text → "If you no longer have the original packaging..."
+```
+
+For a full walkthrough of the API call structure, see [API Basics](./api-basics.md).
+
 ---
 
 ## What makes them work well
@@ -65,6 +80,7 @@ Read [Safety](./safety.md) before you deploy.
 
 ## Further reading
 
+- [API Basics](./api-basics.md) — the shape of a request, conversation history, and handling responses
 - [Anthropic API documentation](https://platform.claude.com/docs) — messages API, system prompts, conversation structure
 - [Anthropic prompt engineering guide](https://platform.claude.com/docs/en/docs/build-with-claude/prompt-engineering/overview)
 
