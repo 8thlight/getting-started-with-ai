@@ -126,13 +126,13 @@ class State(TypedDict):
     context: List[str]
     answer: str
 
-def retrieve(state: State) -> State:
+def retrieve(state: State) -> dict:
     q_vec = np.array(embedder.embed_query(state["question"]))
     sims = doc_vecs @ q_vec / (np.linalg.norm(doc_vecs, axis=1) * np.linalg.norm(q_vec))
     top = np.argsort(sims)[-2:][::-1]
     return {"context": [DOCS[i] for i in top]}
 
-def generate(state: State) -> State:
+def generate(state: State) -> dict:
     prompt = (
         "Answer the question using only the context. If the context doesn't contain the answer, say so.\n\n"
         f"Context:\n- " + "\n- ".join(state["context"]) + f"\n\nQuestion: {state['question']}"
