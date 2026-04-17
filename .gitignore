@@ -9,3 +9,6 @@
 .idea/
 *.swp
 *.swo
+
+# Local planning/spec artifacts (superpowers brainstorming + plans)
+docs/superpowers/
