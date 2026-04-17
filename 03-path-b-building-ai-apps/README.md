@@ -8,6 +8,7 @@ That might mean a chatbot that answers questions about your product docs, a pipe
 
 ## What this path covers
 
+- **[What could I build?](./what-could-i-build.md)** — common AI application patterns with the concepts, components, and starting points for each
 - **[API Basics](./api-basics.md)** — the shape of an API call, conversation history, and handling responses
 - **[Chatbots 101](./chatbots-101.md)** — how they work, what makes them work well, when they're the right answer
 - **[RAG and vectors](./rag-and-vectors.md)** — retrieval-augmented generation, embeddings, and vector databases
