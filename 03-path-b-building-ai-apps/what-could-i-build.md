@@ -124,6 +124,23 @@ A map of common AI application patterns — what they are, what they involve tec
 
 ---
 
+## Fine-tuning
+
+Fine-tuning trains a model on your own dataset to adjust its behavior, style, or domain knowledge beyond what prompting can achieve.
+
+**When it's the right answer:**
+- You have hundreds or thousands of high-quality examples of the exact behavior you want
+- You need consistent style or format that's difficult to specify in a prompt
+- You're doing high-volume inference and a smaller, specialized model would reduce cost and latency
+- You've exhausted what prompting and few-shot examples can do
+
+**When it's not (most of the time):**
+Fine-tuning is expensive, slow to iterate on, and requires a lot of good data. Most gaps that look like fine-tuning problems are prompting problems. Before going there, try: a detailed system prompt, few-shot examples in the prompt, structured output constraints, and RAG for domain knowledge.
+
+**Start here:** [Anthropic fine-tuning documentation](https://docs.anthropic.com/en/docs/build-with-claude/fine-tuning) — check current availability, as fine-tuning support varies by model.
+
+---
+
 ## Where to start if you're new to this
 
 If you're new to building with AI, start with the chatbot or document summarizer — they require the least infrastructure. You need an API key, a prompt, and a way to call the API. RAG and agentic patterns are more involved: RAG requires an embedding model, a vector database, and an ingestion pipeline; agents require careful tool design, error handling, and safety considerations. Get comfortable with the basics before layering in that complexity.
