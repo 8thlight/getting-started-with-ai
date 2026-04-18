@@ -2,6 +2,8 @@
 
 The gap between "this works in a notebook" and "this works in production" is where most AI projects get stuck. The model behaved well in testing, the prototype impressed the stakeholders — and then real users make real requests under real conditions and things break in ways the prototype never surfaced. This doc covers the operational concerns that show up when you ship.
 
+> Code examples throughout are pseudocode — meant to illustrate the concept, not to run as-is.
+
 ---
 
 ## Streaming

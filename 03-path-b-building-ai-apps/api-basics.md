@@ -2,6 +2,8 @@
 
 [Chatbots 101](./chatbots-101.md) explains the concepts. This doc shows the shape of an actual API request and response so you can go from reading to building.
 
+> Code examples throughout are pseudocode — meant to illustrate the concept, not to run as-is.
+
 ---
 
 ## The messages structure

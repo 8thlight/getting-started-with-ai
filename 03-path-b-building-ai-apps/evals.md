@@ -2,6 +2,8 @@
 
 Traditional software testing checks deterministic behavior — a function either returns the right value or it doesn't. AI output is probabilistic. You're checking properties across a distribution, not exact values, and "correct" is often a matter of degree. That difference is what makes evaluating AI systems its own discipline, and why skipping it reliably produces surprises in production.
 
+> Code examples throughout are pseudocode — meant to illustrate the concept, not to run as-is.
+
 ---
 
 ## The spectrum

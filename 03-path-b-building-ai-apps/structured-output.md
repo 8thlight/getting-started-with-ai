@@ -2,6 +2,8 @@
 
 Model output is text. Most applications need data — a category, a score, a list of extracted fields. Structured output is how you bridge that gap: you instruct the model to produce text that conforms to a shape your code can parse and act on.
 
+> Code examples throughout are pseudocode — meant to illustrate the concept, not to run as-is.
+
 ---
 
 ## Why this matters
