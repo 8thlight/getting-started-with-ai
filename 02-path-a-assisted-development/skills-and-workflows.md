@@ -42,9 +42,11 @@ Here are some solid options — check each repo for current install instructions
 
 ## Writing your own
 
-Once you've used a few skills, writing your own is straightforward. A skill is just a Markdown file with clear instructions. The filename becomes the slash command.
+Once you've used a few skills, writing your own is straightforward. A skill is a Markdown file with instructions for Claude Code. Create a directory in `.claude/skills/` at the project or user level — the directory name becomes the slash command:
 
-Create a file in `.claude/commands/` at the project or user level:
+```
+.claude/skills/pr-description/SKILL.md
+```
 
 ```markdown
 # pr-description
@@ -62,6 +64,8 @@ Keep it concise. Use bullet points for the details section.
 ```
 
 Invoke it with `/pr-description` in any session.
+
+The older `.claude/commands/pr-description.md` format still works if you have existing setups — it just lacks the directory structure for supporting files. For new skills, use `.claude/skills/`.
 
 You can write skills with Claude too — describe what you need and ask it to draft the Markdown, or use Superpowers' `writing-plans` skill for structure.
 

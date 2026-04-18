@@ -79,7 +79,7 @@ A map of common AI application patterns — what they are, what they involve tec
 
 **Classification is reliable with a well-designed fallback.** Include "unsure" as a valid output class.
 
-**Start here:** [Chatbots 101](./chatbots-101.md) for the API basics
+**Start here:** [API Basics](./api-basics.md) for the API fundamentals, [Chatbots 101](./chatbots-101.md) for the broader pattern
 
 ---
 
@@ -121,6 +121,23 @@ A map of common AI application patterns — what they are, what they involve tec
 **Agentic systems fail in non-obvious ways.** Build incrementally — start with a single-step tool call, get that right, then chain steps. Read [Safety](./safety.md) before you deploy anything with real-world side effects.
 
 **Start here:** [Agentic Systems](./agentic-systems.md), [MCP and Tools](./mcp-and-tools.md)
+
+---
+
+## Fine-tuning
+
+Fine-tuning trains a model on your own dataset to adjust its behavior, style, or domain knowledge beyond what prompting can achieve.
+
+**When it's the right answer:**
+- You have hundreds or thousands of high-quality examples of the exact behavior you want
+- You need consistent style or format that's difficult to specify in a prompt
+- You're doing high-volume inference and a smaller, specialized model would reduce cost and latency
+- You've exhausted what prompting and few-shot examples can do
+
+**When it's not (most of the time):**
+Fine-tuning is expensive, slow to iterate on, and requires a lot of good data. Most gaps that look like fine-tuning problems are prompting problems. Before going there, try: a detailed system prompt, few-shot examples in the prompt, structured output constraints, and RAG for domain knowledge.
+
+**Start here:** [Anthropic fine-tuning documentation](https://docs.anthropic.com/en/docs/build-with-claude/fine-tuning) — check current availability, as fine-tuning support varies by model.
 
 ---
 

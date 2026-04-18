@@ -2,6 +2,8 @@
 
 A chatbot is an interface where a user asks questions or gives instructions in natural language and gets a response. At the simplest level, that's a call to a model API. What makes chatbots work — and what makes them tricky — is everything built around that call: what context the model has, how conversation history is managed, what it's connected to, and what guardrails are in place.
 
+> Code examples throughout are pseudocode — meant to illustrate the concept, not to run as-is.
+
 ---
 
 ## The basic anatomy
@@ -29,6 +31,21 @@ The second response only makes sense because the model has access to the first e
 **The model response** — what comes back.
 
 Most of the work is in what you put in the system prompt, what you add to the context around user messages, and how you handle the response before it reaches the user.
+
+Here's what that looks like in code:
+
+```
+messages = [
+  { role: "user", content: "What's your return policy?" },
+  { role: "assistant", content: "We accept returns within 30 days..." },
+  { role: "user", content: "What if I don't have the original packaging?" }
+]
+
+response = call_api(system: "You are a support assistant for Acme Co.", messages: messages)
+// response.content[0].text → "If you no longer have the original packaging..."
+```
+
+For a full walkthrough of the API call structure, see [API Basics](./api-basics.md).
 
 ---
 
@@ -65,8 +82,11 @@ Read [Safety](./safety.md) before you deploy.
 
 ## Further reading
 
+- [API Basics](./api-basics.md) — the shape of a request, conversation history, and handling responses
 - [Anthropic API documentation](https://platform.claude.com/docs) — messages API, system prompts, conversation structure
 - [Anthropic prompt engineering guide](https://platform.claude.com/docs/en/docs/build-with-claude/prompt-engineering/overview)
+
+---
 
 ## What's next
 
