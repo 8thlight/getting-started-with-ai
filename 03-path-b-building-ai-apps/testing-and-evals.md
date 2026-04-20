@@ -1,4 +1,4 @@
-# Testing and Evals
+# Evals
 
 Testing AI applications is not the same as testing other software. The system under test is non-deterministic — the same input can produce different outputs across runs, models, or even time of day. "Correct" is fuzzy: an answer can be technically right, the right shape, the right tone, and still be the wrong answer for the user. And ground truth is expensive to produce — somebody has to write it, somebody has to keep it accurate as the product evolves.
 
@@ -32,6 +32,68 @@ Useful things to eval:
 Useless things to eval:
 - "Is this answer good in general." Too vague — the judge will rate everything 4/5.
 - Anything that depends on world knowledge the model trivially has. You're not testing the model's training data, you're testing your wiring.
+
+---
+
+## Building a test set
+
+Start with real inputs from real usage. Synthetic inputs miss the phrasing, ambiguity, and context that users actually bring. If you're building before launch, use inputs from stakeholders or internal testers — anything closer to real than fabricated.
+
+A good test set covers four categories:
+
+**Typical inputs** — the common case. These set the baseline and catch regressions in normal behavior.
+
+**Edge cases** — unusual phrasing, missing information, ambiguous intent. Users don't always ask clean questions. Your test set should include the messier versions.
+
+**Adversarial inputs** — attempts to confuse, manipulate, or jailbreak the system. Relevant in any user-facing application. Even if you don't expect malicious users, these expose fragility in your prompts.
+
+**Known failure cases** — every time something goes wrong in production, add it to the set. Failures in the wild are the most valuable inputs you have. A test set that doesn't grow from production incidents will drift from reality.
+
+---
+
+## Eval patterns by application type
+
+### Chatbots and Q&A
+
+- Does the response answer the question asked?
+- Is it grounded in the provided context, or does it add information that wasn't there?
+- Does it correctly decline when the answer isn't in the context?
+- Does fallback behavior work when retrieval fails or context is missing?
+
+### Classification and triage
+
+- Precision and recall per category — overall accuracy can hide badly behaving categories.
+- Which categories does the model mix up? A confusion matrix tells you more than a single accuracy number.
+- How does it handle inputs that plausibly belong to multiple categories?
+- Does the "unsure" or "other" class behave correctly, or does it swallow edge cases that should be flagged?
+
+### Extraction
+
+- Field-level accuracy — which fields are extracted correctly, and which are consistently missed?
+- False positives — does it extract fields that aren't present in the input?
+- Format conformance — does the output match the expected schema, or does it drift in structure?
+
+### RAG systems
+
+Evaluate retrieval and generation separately before evaluating end-to-end. Conflating them makes it hard to diagnose failures.
+
+- **Retrieval:** Are the right chunks returned for a given query? A retrieval failure can't be fixed by improving the prompt.
+- **Generation:** Given the right context, does the model use it correctly? Does it stay grounded, or does it add information that wasn't in the retrieved chunks?
+- **End-to-end:** Does the full system answer the question correctly? This is your integration test.
+
+### Agents
+
+- **Task completion rate** — does the agent finish the task? Track this over time; it degrades as prompts, tools, and model versions change.
+- **Step correctness** — does it take the right steps in the right order? A task can complete incorrectly if intermediate steps are wrong.
+- **Error recovery** — what happens when a tool call fails or returns unexpected output? Does the agent recover, get stuck, or take a wrong turn?
+
+---
+
+## Regression testing across model updates
+
+Model providers update models. Behavior can shift between versions — things that passed before may not pass after, and new versions can introduce regressions even when the changelog says otherwise.
+
+Run your full eval set against a new model version before migrating. Pin model versions in production so you're not surprised by mid-sprint behavior changes. Test before upgrading, not after.
 
 ---
 
@@ -110,9 +172,14 @@ sys.exit(1 if fails else 0)
 
 ## Further reading
 
+- [Anthropic evals documentation](https://docs.anthropic.com/en/docs/test-and-evaluate/eval-overview) — evaluating models and building eval pipelines
 - [Anthropic's evaluation cookbook](https://github.com/anthropics/anthropic-cookbook/tree/main/misc) — patterns for production evals
 - [LangSmith](https://docs.smith.langchain.com/) — managed eval and observability if you outgrow scripts
+
+---
 
 ## What's next
 
 Once you trust your eval suite, you can move faster on the things you were previously afraid to touch — system prompts, model versions, retrieval strategy. That's the real payoff: tests that let you change the system without holding your breath.
+
+Once you have a working eval set, [Production Concerns](./production.md) covers how to monitor the same signals in a live system. [Safety](./safety.md) covers the specific risks to test for in production AI applications.
