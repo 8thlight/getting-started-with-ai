@@ -1,0 +1,19 @@
+[project]
+name = "track-b-starters"
+version = "0.1.0"
+description = "Runnable LangGraph starters for the Track B pattern docs."
+requires-python = ">=3.10"
+dependencies = [
+  "langgraph",
+  "langchain",
+  "langchain-anthropic",
+  "langchain-openai",
+  "numpy",
+]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = []

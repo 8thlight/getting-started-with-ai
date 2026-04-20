@@ -80,6 +80,53 @@ Read [Safety](./safety.md) before you deploy.
 
 ---
 
+## A starter you can run
+
+A minimal multi-turn chatbot. ~25 lines, one file. Setup is at the top. Or run it directly: [`starters/chatbot.py`](./starters/chatbot.py).
+
+```python
+# pip install langgraph langchain-anthropic
+# export ANTHROPIC_API_KEY=...
+# python chatbot_starter.py
+# (swap model to claude-haiku-4-5 for cheaper iteration)
+
+from langchain_anthropic import ChatAnthropic
+from langchain_core.messages import HumanMessage, SystemMessage
+from langgraph.checkpoint.memory import MemorySaver
+from langgraph.graph import START, StateGraph, MessagesState
+
+SYSTEM = "You are a concise, friendly assistant. If you don't know, say so."
+
+model = ChatAnthropic(model="claude-sonnet-4-6")
+
+def chat(state: MessagesState):
+    messages = [SystemMessage(content=SYSTEM)] + state["messages"]
+    return {"messages": [model.invoke(messages)]}
+
+graph = StateGraph(MessagesState)
+graph.add_node("chat", chat)
+graph.add_edge(START, "chat")
+app = graph.compile(checkpointer=MemorySaver())
+
+config = {"configurable": {"thread_id": "cli"}}
+
+print("Chat with the model. Ctrl-C to exit.\n")
+while True:
+    user = input("you: ").strip()
+    if not user:
+        continue
+    out = app.invoke({"messages": [HumanMessage(content=user)]}, config=config)
+    print(f"bot: {out['messages'][-1].content}\n")
+```
+
+**What it shows:** A LangGraph chat loop with conversation history managed by `MemorySaver`. Run it, tell it your name, then ask what your name is — it remembers.
+
+**What it doesn't:** Persistence across processes, streaming, retries, or the fact that the underlying Anthropic API is stateless. LangGraph's checkpointer is sending the full message list back on every turn — see [Anthropic's messages API docs](https://docs.anthropic.com/en/api/messages) if you want to roll your own.
+
+**Try next:** Change `SYSTEM` to a different persona and re-run. Or swap `MemorySaver` for `SqliteSaver` so history survives restarts.
+
+---
+
 ## Further reading
 
 - [API Basics](./api-basics.md) — the shape of a request, conversation history, and handling responses
