@@ -2,7 +2,7 @@
 
 A chatbot is an interface where a user asks questions or gives instructions in natural language and gets a response. At the simplest level, that's a call to a model API. What makes chatbots work — and what makes them tricky — is everything built around that call: what context the model has, how conversation history is managed, what it's connected to, and what guardrails are in place.
 
-> Code examples throughout are pseudocode — meant to illustrate the concept, not to run as-is.
+> Inline code snippets are pseudocode — meant to illustrate the concept, not to run as-is. For real runnable Python, see the [A starter you can run](#a-starter-you-can-run) section below.
 
 ---
 
