@@ -158,4 +158,4 @@ Ticket: {ticket_text}
 
 ## What's next
 
-Once you can get reliable structured data back from a model, the next question is how to know when it's working. Head to [Evals](./evals.md) for how to test AI features and build a regression suite.
+Once you can get reliable structured data back from a model, the next question is how to know when it's working. Head to [Testing and Evals](./testing-and-evals.md) for how to test AI features and build a regression suite.
