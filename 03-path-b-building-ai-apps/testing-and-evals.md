@@ -1,4 +1,4 @@
-# Evals
+# Testing and Evals
 
 Testing AI applications is not the same as testing other software. The system under test is non-deterministic — the same input can produce different outputs across runs, models, or even time of day. "Correct" is fuzzy: an answer can be technically right, the right shape, the right tone, and still be the wrong answer for the user. And ground truth is expensive to produce — somebody has to write it, somebody has to keep it accurate as the product evolves.
 
