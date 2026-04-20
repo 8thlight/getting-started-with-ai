@@ -15,7 +15,7 @@ That might mean a chatbot that answers questions about your product docs, a pipe
 - **[MCP and tools](./mcp-and-tools.md)** — giving models access to external data and actions
 - **[Agentic systems](./agentic-systems.md)** — multi-agent patterns, orchestration, LangGraph
 - **[Structured output](./structured-output.md)** — getting reliable structured data back from a model
-- **[Evals](./evals.md)** — testing AI features, building a test set, regression testing across model updates
+- **[Testing and evals](./testing-and-evals.md)** — contract tests, LLM-as-judge evals, regression suites, with a runnable harness
 - **[Production concerns](./production.md)** — streaming, caching, costs, rate limits, error handling, monitoring
 - **[Safety](./safety.md)** — prompt injection, data handling, output validation, and what to think about before you ship
 
